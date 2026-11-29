@@ -1,9 +1,8 @@
 {
   "publish": true,
   "cadence_days": 4,
-  "last_run": "2026-11-23",
+  "last_run": "2026-11-29",
   "cities": [
-    "Nashville",
     "Las Vegas",
     "Atlanta",
     "Miami",
@@ -20,7 +19,6 @@
     "New York"
   ],
   "industries": [
-    "garage door companies",
     "water damage restoration companies",
     "home care agencies",
     "auto repair shops",
@@ -233,6 +231,18 @@
       "name": "orthodontists",
       "slug": "local-seo-for-orthodontists",
       "date": "2026-11-23"
+    },
+    {
+      "type": "city",
+      "name": "Nashville",
+      "slug": "local-seo-nashville",
+      "date": "2026-11-29"
+    },
+    {
+      "type": "industry",
+      "name": "garage door companies",
+      "slug": "local-seo-for-garage-door-companies",
+      "date": "2026-11-29"
     }
   ]
 }

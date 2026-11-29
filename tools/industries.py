@@ -1791,4 +1791,108 @@ ORTHODONTISTS = {
   "cta_p": "Start with a free audit of your profile, your reviews, and the three practices showing above you on the map.",
 }
 
-PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS]
+GARAGE_DOORS = {
+  "slug": "local-seo-for-garage-door-companies",
+  "title": "Local SEO for Garage Door Companies | LocalScaling",
+  "meta": "Local SEO for garage door companies. We get your company into the Google map pack and the search results under it, in the towns your techs cover, for spring repairs, openers, and new doors. Starting at $1,500/mo.",
+  "crumb": "Garage door companies",
+  "eyebrow": "Local SEO for garage door companies",
+  "h1": "Local SEO for garage door companies",
+  "lede": "A homeowner with a car stuck behind a door that will not open grabs a phone and calls a company from the map. A family thinking about a new door reads the pages under it, looks at styles and prices, and asks two or three companies to come out. We get your company into both places, in the towns your trucks already drive.",
+  "short": "garage door companies",
+  "industry_value": "Other trade",
+  "you": "Your company",
+
+  "pack_search": "garage door repair near me",
+  "pack_rows": [("Your company", "Garage door supplier · 1.1 mi"), ("Another company", "Garage door supplier · 2.6 mi"), ("A general contractor", "General contractor · 3.8 mi")],
+  "organic_rows": [("Garage door spring repair, same day in your town", "yourcompany.com"), ("Best garage door companies near you", "a directory"), ("Another company", "anothercompany.com")],
+  "pack_note": "Three spots. Someone late for work with the car stuck inside calls one of these.",
+  "both_intro": "When someone searches for garage door repair, Google shows the map first and the regular results under it. The person with a broken spring calls from the map, often within a minute. The person shopping for a new door or opener reads the sites under it and compares a few companies. A company that holds a spot in both gets the emergency call and the bigger job.",
+
+  "timeline": [(1, 2, "peak", "Cold repairs"), (3, 4, "build", "Profile, pages"), (5, 8, "peak", "New doors, openers"), (9, 10, "quiet", "Reviews"), (11, 12, "peak", "Cold snaps")],
+  "timeline_start": 3,
+  "timeline_alt": "A twelve month timeline. January and February bring repair calls on cold mornings, the profile and pages are built in March and April, May to August is the main season for new doors and openers, September and October go to reviews, and November and December bring cold snap repairs again.",
+  "timeline_caption": "The general shape of a year for a garage door company in a place with real winters. Broken springs and stuck doors happen in every month, so the profile has to be ready all year. A build in early spring is in place before people start planning new doors.",
+
+  "intent": [
+    ("garage door repair near me", "Someone whose door will not open and who needs a truck today", "Your Google Business Profile"),
+    ("garage door spring repair [city]", "Someone who heard a loud bang and found a snapped spring", "A service page"),
+    ("garage door opener installation [city]", "A homeowner whose old opener died or who wants one that works from a phone", "A service page"),
+    ("new garage door cost", "A family weighing a new door against one more repair", "A plain answer page"),
+    ("insulated garage doors [city]", "Someone who uses the garage as a gym, a shop, or a laundry room", "A service page"),
+    ("garage door repair in [the town next door]", "Someone who wants a company close enough to come out this afternoon", "A city page"),
+  ],
+
+  "why_eyebrow": "Why garage doors are different",
+  "why_h2": "Half your calls are emergencies, half are shopping",
+  "why_paragraphs": [
+    "A broken spring or a door off its track leaves a car stuck inside or a house open to the street. The person searching wants someone today. They look at the map, check the stars, and call the first company that seems close and honest.",
+    "A new door is a different sale. People look at styles, insulation, windows, and price, and they want to see doors you have put on houses like theirs. They read the pages under the map and ask a few companies for a quote.",
+    ("pull", "Homeowners have heard about the low price on the phone that grows at the door. They look for signs you are not that company."),
+    "The map in this trade is crowded. Some listings belong to call centers that pass the job to whoever is free, and some have no real office behind them. A real company with a true address, real photos of its trucks and its work, and recent reviews from nearby has the better case.",
+  ],
+
+  "leaks_h2": "Six things we find on most garage door company profiles",
+  "leaks_intro": "Each one looks minor. Together they send the call to the company across town.",
+  "leaks": [
+    ("The wrong primary category", "Some companies sit under a general contractor or handyman category. Garage door supplier fits most garage door companies, and it matches what people search for."),
+    ("No pages for the jobs that pay", "Springs, openers, cables, new doors, and commercial doors all on one page. Google picks one page to show for a search, and a page about everything is a weak match for each one."),
+    ("Hours that say open all night", "Some profiles list 24 hours when nobody answers after six. People call, get voicemail, and call the next company. If you do run after hours, the profile should say so and the phone should be answered."),
+    ("Stock photos", "Photos of doors you never installed and a truck that is not yours. Real photos of your crew, your vans, and finished jobs tell people you are a real local company."),
+    ("Nothing about price", "People ask about the service call fee and what a spring costs before anything else. A site that never mentions how you price sends them to the company that does."),
+    ("Reviews that stopped", "A burst of reviews two years ago and nothing since. Every repair is a chance to ask, and a steady flow of recent reviews does more than an old pile."),
+  ],
+
+  "how_h2": "Built around how homeowners pick a garage door company",
+  "how": [
+    ("We set up the categories and the profile", "Garage door supplier as the primary category, your true hours, the services people search for listed one by one, and photos of your crew, trucks, and finished doors."),
+    ("We build a page for each service", "Spring repair, opener repair and installation, cable and roller repair, new doors, and commercial doors, only for what you do. Each one gets its own page. Those pages are what put you in the results under the map."),
+    ("We answer the price questions", "How your service call works, what changes the cost of a repair, and what goes into the price of a new door. Plain answers bring in people who would otherwise call around and pick the lowest number."),
+    ("We build pages for the towns you cover", "One page for each town your techs drive to, with work you have done there. Your profile keeps your real address, and the pages reach the towns around it."),
+    ("We ask for reviews after every job", "A text with a link goes out when the door is working again. Reviews that mention the town and the job help the most, and you never pay or trade anything for them."),
+    ("We report calls and booked jobs", "Each month you see where you rank across your towns, how that moved, and how many people called. Traffic stays off the report because nobody fixes a door from traffic."),
+  ],
+
+  "searches_h2": "What your next customer is typing",
+  "searches": ["garage door repair near me", "garage door spring repair", "garage door won't open", "garage door opener repair", "new garage door", "garage door off track", "same day garage door repair", "garage door installation"],
+  "specialty_searches": ["broken garage door spring", "garage door cable repair", "garage door roller replacement", "garage door panel replacement", "smart garage door opener", "insulated garage doors", "carriage style garage doors", "garage door weather seal", "commercial garage door repair", "roll up door repair", "garage door keypad not working", "reparacion de puertas de garaje"],
+  "searches_note": "Add your town or city to any of these and that is the search. The specialty ones have fewer companies after them, and many turn into a bigger job. Each one needs its own page, and that is most of the work.",
+
+  "included": [
+    ("Google Business Profile", "Garage door supplier as the primary category, true hours, the services people search for, real photos of your crew and work, and regular posts. This is what wins the map."),
+    ("Service pages", "One page for each service you want more of, written for the person typing the search. This is what wins the listing under the map."),
+    ("Town pages", "One page for each town your trucks cover, so people nearby can see you work on their street."),
+    ("Listings that match", "One name, address, and phone number across the directories Google checks, with old numbers and duplicate listings cleaned up."),
+    ("Review generation", "A request after every job, sent while the customer is still glad the door works, with replies from you on each one."),
+    ("Your website", "Built for local search, with a click to call button up top, a page on how you price, and a structure that gets stronger every year."),
+  ],
+
+  "fit_h2": "Which garage door companies this is for",
+  "fit_yes": [
+    "A company with its own trucks, techs, and a real address",
+    "You have room on the schedule for more repair calls or installs",
+    "You want more of a certain job, like new doors or commercial work",
+    "You can give it three to six months before you judge it",
+  ],
+  "fit_no": [
+    "You need the phone to ring this week. Ads do that faster",
+    "You want listings at addresses where nobody works",
+    "You sell leads on to other companies",
+    "You want reviews traded for discounts or gifts",
+  ],
+
+  "faq": [
+    ("We already run Google ads. Do we need this?", "Ads stop the day you stop paying. The map and the results under it keep sending calls, and many people scroll past the ads to the map. Most companies do best with both, and the ads can shrink as the organic calls grow."),
+    ("How long until the phone rings more?", "Usually three to six months to start seeing big results. Fixing the profile and listings moves the map first. Service pages and town pages take longer and keep building."),
+    ("We cover towns where we have no office. Can we show up there?", "In the results under the map, yes, with a good page for each town. On the map, distance from your address counts, so the closest towns come first. A second listing needs a real staffed office, and a mailbox or virtual office can get the whole profile suspended."),
+    ("The map is full of listings that are not real companies. What can we do?", "You can report listings that break Google's rules, and we show you how. The steadier answer is a profile that is clearly real: a true address, real photos, and recent reviews from nearby. That is the profile people trust when they call."),
+    ("Should we list our prices?", "That is up to you. Many companies explain the service call fee and what changes the cost of a repair or a new door. People search for price, so a plain page on it helps either way."),
+    ("We do commercial doors too. Can that have its own pages?", "Yes. Commercial searches are a separate set of words and a separate customer. They get their own pages, and the profile lists the services."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Be the company people call when the door will not open.",
+  "cta_p": "Start with a free audit of your profile, your reviews, and the three companies showing above you on the map.",
+}
+
+PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS]

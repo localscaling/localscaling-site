@@ -968,4 +968,66 @@ DENVER = {
   "cta_p": "We map where you rank across Denver and the suburbs around it, show you which areas are within reach now, and tell you what the rest would take.",
 }
 
-PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER]
+NASHVILLE = {
+  "slug": "local-seo-nashville",
+  "city": "Nashville",
+  "short": "Nashville",
+  "region": "Davidson County and Middle Tennessee",
+  "title": "Local SEO Agency in Nashville | LocalScaling",
+  "meta": "Local SEO for Nashville service businesses. We get contractors, clinics, and firms into the Google map pack and the search results under it, from East Nashville to Green Hills and out to Franklin, Hendersonville, and Murfreesboro. Starting at $1,500/mo.",
+  "eyebrow": "Serving Nashville and Middle Tennessee",
+  "h1": "Local SEO agency in Nashville",
+  "lede": "We get local service businesses into the map pack and the search results under it, in the Nashville neighborhoods and nearby cities their customers search from. The city keeps growing in every direction, and people here look for someone on their side of the river and close to home.",
+
+  "why_eyebrow": "Why Nashville is different",
+  "why_h2": "One metro government, many places people name",
+  "why_paragraphs": [
+    "Nashville and Davidson County share one metro government, so places like Antioch, Bellevue, Donelson, and Madison are part of the city even though people name them on their own. A Nashville address can sit a long drive from downtown, and customers know it.",
+    ("pull", "Every address says Nashville. People still search by the name of their part of town."),
+    "The Cumberland River runs between downtown and East Nashville, and the interstates split the rest. I-40, I-24, and I-65 meet near downtown, and a short trip on the map can take a long time at rush hour. Most people pick someone on their side of town.",
+    "Past the county line, the suburbs are markets of their own. Franklin and Brentwood are in Williamson County, Hendersonville is up in Sumner County, and Murfreesboro and Smyrna are down I-24 in Rutherford County. A business in Green Hills rarely shows on the map for a homeowner in Hendersonville, however strong the profile.",
+  ],
+
+  "search_example": "electrician East Nashville",
+  "pack_rows": [("Your company", "Electrician · 0.7 mi"), ("Another company", "Electrician · 1.9 mi"), ("Another company", "Electrical installation service · 3.1 mi")],
+  "organic_rows": [("Electrician in East Nashville, panel upgrades and rewiring", "yourcompany.com"), ("Electricians in Nashville", "a directory"), ("Another company", "anothercompany.com")],
+  "both_intro": "When someone in Nashville or a nearby city searches for what you do, Google shows the map first and the regular results under it, and both change with the place they are searching from. A business that holds a spot in both, for that place, gets the call.",
+
+  "how_h2": "Built around how Nashville searches",
+  "how": [
+    ("We measure your real reach first", "We check where your profile ranks from a grid of points across Nashville and the cities you serve, from Hendersonville down to Murfreesboro. A search from your own office says very little about the other side of the river. The plan comes from the grid."),
+    ("We build a page for each part of town people name", "A homeowner in Sylvan Park looking for a roofer types Sylvan Park, and someone in Donelson types Donelson. Your site and profile use the names people here actually say."),
+    ("We plan around the river and the interstates", "The Cumberland and the three interstates decide how far your customers will look. We start with the areas on your side of town and reach further once those are won, so the effort goes where the calls are."),
+    ("We treat each suburb as its own market", "Franklin, Brentwood, Hendersonville, Mt. Juliet, and Murfreesboro have their own downtowns and their own loyalty. Each one you want gets its own page, its own reviews from customers there, and its own spot on the grid."),
+  ],
+
+  "included": [
+    ("Google Business Profile", "Categories that fit your work, the services people look for, a service area drawn around where you really go, real photos, and regular posts. This is what wins the map."),
+    ("Neighborhood and suburb pages", "A page for each part of town and each nearby city you want, written for the people who live there. These are what put you in the results under the map."),
+    ("Listings that match", "One name, address, and phone number on every directory Google compares, from the national ones to the Tennessee and trade ones."),
+    ("Review generation", "A request sent at the right moment after each job or visit, so every area you serve collects recent reviews from people who live there."),
+    ("Monthly reporting", "Your rank on the grid, area by area, what changed since last month, and how many people called."),
+    ("Your website", "Built for local search from the start, with a page for each service and each place you work. Every client gets one."),
+  ],
+
+  "areas_h2": "Areas we work across Nashville and nearby cities",
+  "areas": ["East Nashville","The Gulch","Germantown","12South","Sylvan Park","The Nations","Green Hills","Hillsboro Village","Inglewood","Donelson","Hermitage","Antioch","Bellevue","Madison","Brentwood","Franklin","Hendersonville","Mt. Juliet","Murfreesboro","Smyrna"],
+  "areas_note": "These are a starting point. If your neighborhood or city is missing, ask and we will tell you honestly whether it is within reach.",
+  "more_cities": ["local-seo-los-angeles", "local-seo-houston", "local-seo-phoenix", "local-seo-dallas", "local-seo-san-diego", "local-seo-chicago", "local-seo-san-antonio", "local-seo-austin", "local-seo-jacksonville", "local-seo-fort-worth", "local-seo-charlotte", "local-seo-columbus", "local-seo-indianapolis", "local-seo-san-jose", "local-seo-seattle", "local-seo-denver"],
+
+  "faq": [
+    ("You are not in Nashville. Does that matter?", "No. Google looks at your location, your profile, your reviews, and your site, and none of those depend on where we work. We run Nashville campaigns remotely and report to you every month."),
+    ("How long until I see results?", "Usually three to six months to start seeing big results. Some parts of town move faster than others, and we tell you which before you commit."),
+    ("Our address says Nashville but we are out in Antioch. What should our pages say?", "Both names, each where it fits. People close by search for Antioch, and people further out search for Nashville. Your profile keeps your real address, and your site gets a page for each place you want to win."),
+    ("We are in Franklin. Can we show up for customers in Nashville?", "In the results under the map, yes, with good pages for the Nashville neighborhoods you serve. On the map, distance counts, so Williamson County comes first. A second listing in Nashville needs a real staffed office."),
+    ("Why do we show on the map in one part of town and not another?", "The map changes with where the searcher is standing, and the business closest to them with a strong profile usually wins. That is why we check your rank from a grid of points and plan area by area."),
+    ("Can one profile cover the whole metro?", "No single listing reaches from Hendersonville to Murfreesboro and out to Bellevue. You win the area around your address first, then reach further with neighborhood and suburb pages as the profile gets stronger. A virtual office or a mailbox can get the whole profile suspended."),
+    ("Does all the tourist traffic matter for a service business?", "Very little. Visitors search for food and music. The people who need a roofer, a dentist, or an accountant live here, and the plan is built around where they live."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Find out which parts of Nashville you can win.",
+  "cta_p": "We map where you rank across Nashville and the cities around it, show you which areas are within reach now, and tell you what the rest would take.",
+}
+
+PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE]
