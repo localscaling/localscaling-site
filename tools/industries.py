@@ -1895,4 +1895,109 @@ GARAGE_DOORS = {
   "cta_p": "Start with a free audit of your profile, your reviews, and the three companies showing above you on the map.",
 }
 
-PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS]
+WATER_DAMAGE = {
+  "slug": "local-seo-for-water-damage-restoration-companies",
+  "title": "Local SEO for Water Damage Restoration Companies | LocalScaling",
+  "meta": "Local SEO for water damage restoration companies. We get your company into the Google map pack and the search results under it, in the towns your crews cover, for burst pipes, flooded basements, and sewage backups. Starting at $1,500/mo.",
+  "crumb": "Water damage restoration",
+  "eyebrow": "Local SEO for water damage restoration",
+  "h1": "Local SEO for water damage restoration companies",
+  "lede": "A homeowner standing in an inch of water at two in the morning searches on a phone, looks at the map, and calls whoever answers first. A property manager with a slow leak behind a wall reads the pages under it and checks who knows insurance work. We get your company into both places, in the towns your crews can reach fast.",
+  "short": "restoration companies",
+  "industry_value": "Restoration",
+  "you": "Your company",
+
+  "pack_search": "water damage restoration near me",
+  "pack_rows": [("Your company", "Water damage restoration service · 1.0 mi"), ("Another company", "Water damage restoration service · 2.4 mi"), ("A carpet cleaner", "Carpet cleaning service · 3.6 mi")],
+  "organic_rows": [("Emergency water removal and drying in your town", "yourcompany.com"), ("Best water damage companies near you", "a directory"), ("Another company", "anothercompany.com")],
+  "pack_note": "Three spots. Someone with water spreading across the floor calls one of these and stops looking.",
+  "both_intro": "When someone searches for water damage help, Google shows the map first and the regular results under it. The person with a burst pipe calls from the map within minutes. The person with a stain on the ceiling or a musty basement reads the sites under it to learn what it costs and how insurance works. A company that holds a spot in both gets the emergency call and the bigger claim.",
+
+  "timeline": [(1, 2, "peak", "Burst pipes"), (3, 4, "build", "Profile, pages"), (5, 6, "quiet", "Reviews"), (7, 9, "peak", "Storms"), (10, 10, "quiet", "Prep"), (11, 12, "peak", "Freezes")],
+  "timeline_start": 3,
+  "timeline_alt": "A twelve month timeline. January and February bring burst pipe calls, the profile and pages are built in March and April, May and June go to reviews, July to September bring storm calls in many places, October is for getting ready, and November and December bring the first hard freezes.",
+  "timeline_caption": "The general shape of a year for a restoration company in a place with cold winters and a storm season. Leaks from water heaters, dishwashers, and supply lines happen every week, so the profile has to be ready all year. A build in early spring is in place before the next storm or freeze.",
+
+  "intent": [
+    ("water damage restoration near me", "Someone with water on the floor right now who needs a crew tonight", "Your Google Business Profile"),
+    ("flooded basement cleanup [city]", "A homeowner after a heavy rain or a failed sump pump", "A service page"),
+    ("sewage backup cleanup [city]", "Someone with a backed up drain who wants it gone and the house safe", "A service page"),
+    ("does insurance cover water damage", "A homeowner who wants to know what the claim looks like before calling", "A plain answer page"),
+    ("ceiling water damage repair [city]", "Someone who found a stain or a sag and wants to know how bad it is", "A service page"),
+    ("water removal in [the town next door]", "Someone who wants a crew close enough to be there within the hour", "A city page"),
+  ],
+
+  "why_eyebrow": "Why restoration is different",
+  "why_h2": "The call is urgent and the job runs through an insurer",
+  "why_paragraphs": [
+    "Most of your work starts with a bad night. A pipe bursts, a water heater gives out, or a storm pushes water under the door. The person searching is scared and wants to know one thing: who can be here soon. They look at the map, check the stars, and call.",
+    "Then the job gets long. There is drying, a claim, an adjuster, photos, and often rebuild work after. Homeowners and property managers want a company that knows how that goes, and many read your site before they let a crew start.",
+    ("pull", "People call the first company that answers. They keep the one that explains the claim."),
+    "The map in this trade is crowded with call centers and lead sellers that pass the job to whoever is free. Some insurers also send work to their own preferred vendors. A real local company with a true address, real photos of its crew and equipment, and recent reviews from nearby has a strong case on the map and in the results under it.",
+  ],
+
+  "leaks_h2": "Six things we find on most restoration company profiles",
+  "leaks_intro": "Each one looks minor. Together they send the call to the company across town.",
+  "leaks": [
+    ("The wrong primary category", "Some companies sit under carpet cleaning or a general contractor category. Water damage restoration service is its own category, and it matches what people search for."),
+    ("Open all night on paper", "The profile says 24 hours and the phone goes to voicemail at midnight. People call the next company. If you run after hours, the profile should say so and someone should answer."),
+    ("One page for every kind of damage", "Water, sewage, storms, fire, and mold on a single page. Google picks one page to show for a search, and a page about everything is a weak match for each one."),
+    ("Nothing about insurance", "The first question after the water stops is whether insurance pays. A site that never explains how you work with claims sends people to the company that does."),
+    ("Stock photos of floods", "Pictures of a flood you never worked and equipment that is not yours. Real photos of your vans, your drying equipment, and your crew tell people you are a real local company."),
+    ("Reviews asked for at the wrong time", "Many companies ask once the rebuild is done, months later. A good moment comes earlier, when the house is dry, and a steady flow of reviews does more than a burst."),
+  ],
+
+  "how_h2": "Built around how people pick a restoration company",
+  "how": [
+    ("We set up the categories and the profile", "Water damage restoration service as the primary category, other categories only for work you really do, your true hours, the services people search for, and photos of your crew, trucks, and equipment."),
+    ("We build a page for each kind of job", "Water removal, flooded basements, sewage backups, ceiling and wall damage, storm damage, and commercial work, only for what you do. Each one gets its own page. Those pages are what put you in the results under the map."),
+    ("We answer the insurance questions", "How you work with insurance, what the homeowner does first, and what happens when the adjuster comes. Plain answers bring in people who are still deciding who to call."),
+    ("We build pages for the towns you cover", "One page for each town your crews reach fast, with work you have done there. Your profile keeps your real address, and the pages reach the towns around it."),
+    ("We ask for reviews when the house is dry", "A text with a link goes out once the drying is done and the customer can breathe again. Reviews that name the town and the job help the most, and you never pay or trade anything for them."),
+    ("We report calls and booked jobs", "Each month you see where you rank across your towns, how that moved, and how many people called. Traffic stays off the report because nobody dries a basement from traffic."),
+  ],
+
+  "searches_h2": "What your next customer is typing",
+  "searches": ["water damage restoration near me", "emergency water removal", "water extraction", "flooded basement cleanup", "water mitigation", "flood cleanup", "water damage restoration cost", "water damage repair"],
+  "specialty_searches": ["sewage backup cleanup", "basement flood cleanup", "ceiling water damage repair", "burst pipe water damage", "water heater leak cleanup", "storm damage repair", "commercial water damage restoration", "mold remediation", "black mold removal", "smoke damage restoration", "hardwood floor water damage", "crawl space water removal"],
+  "searches_note": "Add your town or city to any of these and that is the search. The specialty ones have fewer companies after them, and many turn into a bigger job. Each one needs its own page, and that is most of the work.",
+
+  "included": [
+    ("Google Business Profile", "Water damage restoration service as the primary category, true hours, the services people search for, real photos of your crew and equipment, and regular posts. This is what wins the map."),
+    ("Service pages", "One page for each kind of job you want more of, written for the person typing the search. This is what wins the listing under the map."),
+    ("Town pages", "One page for each town your crews cover, so people nearby can see you work on their street."),
+    ("Listings that match", "One name, address, and phone number across the directories Google checks, with old numbers and duplicate listings cleaned up."),
+    ("Review generation", "A request once the house is dry, sent while the customer still remembers who showed up, with replies from you on each one."),
+    ("Your website", "Built for local search, with a click to call button up top, your certifications if you hold them, a page on insurance, and a structure that gets stronger every year."),
+  ],
+
+  "fit_h2": "Which restoration companies this is for",
+  "fit_yes": [
+    "A company with its own crews, equipment, and a real address",
+    "You can answer the phone and send a crew at night",
+    "You want more of a certain job, like sewage work or commercial losses",
+    "You can give it three to six months before you judge it",
+  ],
+  "fit_no": [
+    "You need the phone to ring this week. Ads do that faster",
+    "You want listings at addresses where nobody works",
+    "You sell leads on to other companies",
+    "You want reviews traded for discounts or gifts",
+  ],
+
+  "faq": [
+    ("We get most jobs from insurance referrals. Do we need this?", "Referrals still matter, and many homeowners search your name before they agree to a company. Local search also brings the people who call before they ever talk to their insurer, and that is a lot of people at two in the morning."),
+    ("How long until the phone rings more?", "Usually three to six months to start seeing big results. Fixing the profile and listings moves the map first. Service pages and town pages take longer and keep building."),
+    ("We already run Google ads and Local Services Ads. Do we need this too?", "Ads stop the day you stop paying, and many people scroll past them to the map. The map and the results under it keep sending calls. Most companies do best with both, and the ads can shrink as the organic calls grow."),
+    ("The map is full of call centers. What can we do?", "You can report listings that break Google's rules, and we show you how. The steadier answer is a profile that is clearly real: a true address, real photos, and recent reviews from nearby. That is the profile people trust when they call."),
+    ("We cover towns where we have no office. Can we show up there?", "In the results under the map, yes, with a good page for each town. On the map, distance from your address counts, so the closest towns come first. A second listing needs a real staffed office, and a mailbox or virtual office can get the whole profile suspended."),
+    ("Should we talk about cost on our site?", "That is up to you. Many companies explain what changes the cost and how they work with insurance. People search for both, so a plain page helps either way."),
+    ("We also do fire and mold work. Can that have its own pages?", "Yes. Each kind of job is a separate set of searches and often a separate customer. They get their own pages, and the profile lists the services."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Be the company people call when the water is still coming in.",
+  "cta_p": "Start with a free audit of your profile, your reviews, and the three companies showing above you on the map.",
+}
+
+PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE]

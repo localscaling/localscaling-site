@@ -1030,4 +1030,65 @@ NASHVILLE = {
   "cta_p": "We map where you rank across Nashville and the cities around it, show you which areas are within reach now, and tell you what the rest would take.",
 }
 
-PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE]
+LAS_VEGAS = {
+  "slug": "local-seo-las-vegas",
+  "city": "Las Vegas",
+  "short": "Vegas",
+  "region": "the Las Vegas Valley",
+  "title": "Local SEO Agency in Las Vegas | LocalScaling",
+  "meta": "Local SEO for Las Vegas service businesses. We get contractors, clinics, and firms into the Google map pack and the search results under it, from Summerlin to Mountain's Edge and out to Henderson, North Las Vegas, and Boulder City. Starting at $1,500/mo.",
+  "eyebrow": "Serving Las Vegas and the valley",
+  "h1": "Local SEO agency in Las Vegas",
+  "lede": "We get local service businesses into the map pack and the search results under it, in the parts of the valley their customers search from. The valley keeps filling in toward the mountains on every side, and people here look for someone close to home.",
+
+  "why_eyebrow": "Why Las Vegas is different",
+  "why_h2": "One address on the envelope, several cities on the map",
+  "why_paragraphs": [
+    "Much of what people call Las Vegas sits outside the city limits. Paradise, Spring Valley, Enterprise, and Sunrise Manor are unincorporated parts of Clark County, and they still use Las Vegas mailing addresses. Most of the Strip is in Paradise. Henderson, North Las Vegas, and Boulder City are cities of their own.",
+    ("pull", "Every envelope says Las Vegas. People still search by the name of their part of the valley."),
+    "The master planned communities carry their own names, and people use them. A family in Summerlin types Summerlin, and someone in Mountain's Edge types Mountain's Edge. A page that only says Las Vegas gives either of them little reason to think you work on their street.",
+    "The freeways split the valley. I-15 runs north and south past the Strip, US 95 cuts across toward Henderson and the northwest, and the 215 loops around the south and west sides. A short trip on the map can feel long at rush hour, so most people pick someone on their side of the valley.",
+  ],
+
+  "search_example": "dentist Green Valley",
+  "pack_rows": [("Your practice", "Dentist · 0.6 mi"), ("Another practice", "Dentist · 1.8 mi"), ("Another practice", "Cosmetic dentist · 2.7 mi")],
+  "organic_rows": [("Family dentist in Green Valley, Henderson", "yourpractice.com"), ("Dentists in Henderson", "a directory"), ("Another practice", "anotherpractice.com")],
+  "both_intro": "When someone in Las Vegas or a nearby city searches for what you do, Google shows the map first and the regular results under it, and both change with the place they are searching from. A business that holds a spot in both, for that place, gets the call.",
+
+  "how_h2": "Built around how the valley searches",
+  "how": [
+    ("We measure your real reach first", "We check where your profile ranks from a grid of points across the valley, from Centennial Hills down to Inspirada. A search from your own office says very little about the other side of I-15. The plan comes from the grid."),
+    ("We build a page for each community people name", "A homeowner in Mountain's Edge looking for AC repair types Mountain's Edge, and someone in The Lakes types The Lakes. Your site and profile use the names people here actually say."),
+    ("We treat Henderson and North Las Vegas as their own markets", "They are separate cities with their own downtowns and their own loyalty. Each one you want gets its own page, its own reviews from customers there, and its own spot on the grid."),
+    ("We plan around the freeways", "I-15, US 95, and the 215 decide how far your customers will look. We start with the areas closest to you and reach further once those are won, so the effort goes where the calls are."),
+  ],
+
+  "included": [
+    ("Google Business Profile", "Categories that fit your work, the services people look for, a service area drawn around where you really go, real photos, and regular posts. This is what wins the map."),
+    ("Community and city pages", "A page for each community and nearby city you want, written for the people who live there. These are what put you in the results under the map."),
+    ("Listings that match", "One name, address, and phone number on every directory Google compares, from the national ones to the Nevada and trade ones."),
+    ("Review generation", "A request sent at the right moment after each job or visit, so every area you serve collects recent reviews from people who live there."),
+    ("Monthly reporting", "Your rank on the grid, area by area, what changed since last month, and how many people called."),
+    ("Your website", "Built for local search from the start, with a page for each service and each place you work. Every client gets one."),
+  ],
+
+  "areas_h2": "Areas we work across the Las Vegas Valley",
+  "areas": ["Downtown","Arts District","Summerlin","Centennial Hills","Skye Canyon","The Lakes","Peccole Ranch","Spring Valley","Enterprise","Mountain's Edge","Southern Highlands","Paradise","Sunrise Manor","Henderson","Green Valley","Anthem","Inspirada","North Las Vegas","Aliante","Boulder City"],
+  "areas_note": "These are a starting point. If your community or city is missing, ask and we will tell you honestly whether it is within reach.",
+  "more_cities": ["local-seo-los-angeles", "local-seo-houston", "local-seo-phoenix", "local-seo-dallas", "local-seo-san-diego", "local-seo-chicago", "local-seo-san-antonio", "local-seo-austin", "local-seo-jacksonville", "local-seo-fort-worth", "local-seo-charlotte", "local-seo-columbus", "local-seo-indianapolis", "local-seo-san-jose", "local-seo-seattle", "local-seo-denver", "local-seo-nashville"],
+
+  "faq": [
+    ("You are not in Las Vegas. Does that matter?", "No. Google looks at your location, your profile, your reviews, and your site, and none of those depend on where we work. We run Las Vegas campaigns remotely and report to you every month."),
+    ("How long until I see results?", "Usually three to six months to start seeing big results. Some parts of the valley move faster than others, and we tell you which before you commit."),
+    ("Our address says Las Vegas but we are in Spring Valley. What should our pages say?", "Both names, each where it fits. People close by search for Spring Valley, and people further out search for Las Vegas. Your profile keeps your real address, and your site gets a page for each place you want to win."),
+    ("We are in Henderson. Can we show up for customers in Summerlin?", "In the results under the map, yes, with good pages for the Summerlin communities you serve. On the map, distance counts, so Henderson and the areas near you come first. A second listing across the valley needs a real staffed office."),
+    ("Do we need to reach tourists?", "For most service businesses, no. Visitors search for shows and restaurants. The people who need AC repair, a dentist, or a family lawyer live here, and the plan is built around where they live."),
+    ("Can one profile cover the whole valley?", "No single listing reaches from Aliante to Inspirada and out to Summerlin. You win the area around your address first, then reach further with community and city pages as the profile gets stronger. A virtual office or a mailbox can get the whole profile suspended."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Find out which parts of the valley you can win.",
+  "cta_p": "We map where you rank across Las Vegas and the cities around it, show you which areas are within reach now, and tell you what the rest would take.",
+}
+
+PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS]
