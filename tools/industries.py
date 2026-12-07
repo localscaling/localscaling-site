@@ -2000,4 +2000,108 @@ WATER_DAMAGE = {
   "cta_p": "Start with a free audit of your profile, your reviews, and the three companies showing above you on the map.",
 }
 
-PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE]
+HOME_CARE = {
+  "slug": "local-seo-for-home-care-agencies",
+  "title": "Local SEO for Home Care Agencies | LocalScaling",
+  "meta": "Local SEO for home care agencies. We get your agency into the Google map pack and the search results under it, in the towns your caregivers cover, for families looking for personal care, companion care, and help at home. Starting at $1,500/mo.",
+  "crumb": "Home care agencies",
+  "eyebrow": "Local SEO for home care agencies",
+  "h1": "Local SEO for home care agencies",
+  "lede": "A daughter who just saw her father struggle on the stairs searches for help near his house, often from a different city. She checks the map, then reads the pages under it to learn what care costs and who the caregivers are. We get your agency into both places, in the towns your caregivers already serve.",
+  "short": "home care agencies",
+  "industry_value": "Other health",
+  "you": "Your agency",
+
+  "pack_search": "home care near me",
+  "pack_rows": [("Your agency", "Home health care service · 1.2 mi"), ("Another agency", "Home health care service · 2.5 mi"), ("An assisted living community", "Assisted living facility · 3.1 mi")],
+  "organic_rows": [("In-home care for seniors, personal and companion care in your town", "youragency.com"), ("Best home care agencies near you", "a directory"), ("Another agency", "anotheragency.com")],
+  "pack_note": "Three spots. A worried family calls one or two of these and books a visit.",
+  "both_intro": "When a family searches for home care, Google shows the map first and the regular results under it. The person who needs help this week calls from the map. The person planning ahead reads the sites under it and compares a few agencies on cost, hours, and caregivers. An agency that holds a spot in both gets the urgent call and the family still deciding.",
+
+  "timeline": [(1, 2, "peak", "After visits"), (3, 4, "build", "Profile, pages"), (5, 8, "quiet", "Reviews, hiring"), (9, 10, "build", "Town pages"), (11, 12, "peak", "Family visits")],
+  "timeline_start": 3,
+  "timeline_alt": "A twelve month timeline. January and February bring calls from families who saw a parent over the holidays, the profile and pages are built in March and April, May to August goes to reviews and caregiver hiring, town pages are added in September and October, and November and December bring holiday visits and the first calls.",
+  "timeline_caption": "The general shape of a year for a home care agency. A fall, a hospital stay, or a new diagnosis can start a search in any month, so the profile has to be ready all year. Many families notice a parent needs help when they visit over the holidays.",
+
+  "intent": [
+    ("home care near me", "Someone whose parent came home from the hospital and needs help this week", "Your Google Business Profile"),
+    ("in-home care for elderly parents [city]", "An adult child searching for a parent who lives in another town", "A service page"),
+    ("dementia care at home [city]", "A spouse or child caring for someone with memory loss who needs a break", "A service page"),
+    ("home care vs home health", "A family trying to work out which kind of help their parent needs", "A plain answer page"),
+    ("how much does home care cost", "Someone weighing care at home against a move to assisted living", "A plain answer page"),
+    ("caregiver jobs [city]", "A caregiver looking for steady hours close to home", "A careers page"),
+  ],
+
+  "why_eyebrow": "Why home care is different",
+  "why_h2": "The person searching is often not the person who needs care",
+  "why_paragraphs": [
+    "Most home care searches start with a son, a daughter, or a spouse. Something happened: a fall, a hospital stay, a parent who stopped eating well. They search for help near the parent's home, and many of them live hours away. They call from the map and read the sites under it, often late at night.",
+    "What they want to know is plain. Who will come into the house, how the caregivers are screened, what it costs, the shortest visit you take, and how soon you can start. A site that answers those questions gets the call. A site that only says compassionate care gets skipped.",
+    ("pull", "Families pick the agency that explains its caregivers. They stay with the one that sends the same caregiver each week."),
+    "There is a second audience. Your growth depends on caregivers, and they look for work on Google too. The same profile, site, and town pages that bring families can bring applicants, and an agency that can staff a case says yes more often.",
+  ],
+
+  "leaks_h2": "Six things we find on most home care agency profiles",
+  "leaks_intro": "Each one looks minor. Together they send the family to the agency across town.",
+  "leaks": [
+    ("The wrong primary category", "Some agencies sit under a category for assisted living or nursing homes. Home health care service is what most home care agencies use, and hospice has its own category if you offer it."),
+    ("One page for every kind of care", "Personal care, companion care, dementia care, overnight care, and respite care all on one page. Google picks one page to show for a search, and a page about everything is a weak match for each one."),
+    ("Nothing about cost", "Families ask about the hourly rate and the shortest visit before anything else. A site that never explains how you price sends them to the agency that does."),
+    ("Stock photos of smiling seniors", "Pictures of people who have never worked for you. Real photos of your office, your team, and your caregivers, with their permission, tell families who will come to the door."),
+    ("No careers page", "Caregivers search for jobs near home and land on the agency with a clear page about pay, hours, and how to apply. Without one, the applicants go elsewhere."),
+    ("Reviews that stopped", "A few reviews from years ago and nothing since. Families and caregivers both read them, and a steady flow of recent reviews does more than an old pile."),
+  ],
+
+  "how_h2": "Built around how families pick a home care agency",
+  "how": [
+    ("We set up the categories and the profile", "Home health care service as the primary category, other categories only for care you really give, your true hours, the services people search for, and real photos of your team."),
+    ("We build a page for each kind of care", "Personal care, companion care, dementia care, overnight and live-in care, respite care, and help after a hospital stay, only for what you offer. Each one gets its own page. Those pages are what put you in the results under the map."),
+    ("We answer the questions families ask first", "How you screen and train caregivers, how billing works, the shortest visit you take, and how soon care can start. Plain answers bring in families who are still comparing agencies."),
+    ("We build pages for the towns you cover", "One page for each town your caregivers reach, so a family searching for a parent there can see you serve that street. Your profile keeps your real office address, and the pages reach the towns around it."),
+    ("We build a careers page that ranks", "Pay, hours, the areas you staff, and how to apply, on a page written for the caregiver typing the search. More applicants means fewer cases turned away."),
+    ("We report calls and new clients", "Each month you see where you rank across your towns, how that moved, and how many families and applicants reached you. Traffic stays off the report because no family books care from traffic."),
+  ],
+
+  "searches_h2": "What your next client is typing",
+  "searches": ["home care near me", "in-home care for seniors", "senior care near me", "home care agency", "caregiver for elderly", "elderly care at home", "home care services", "in-home caregivers"],
+  "specialty_searches": ["dementia care at home", "Alzheimer's home care", "24 hour home care", "live-in caregiver", "overnight caregiver", "respite care for caregivers", "home care after surgery", "hospital to home care", "companion care for seniors", "personal care aide", "home care for veterans", "caregiver jobs near me"],
+  "searches_note": "Add your town or city to any of these and that is the search. The specialty ones have fewer agencies after them, and many become long term clients. Each one needs its own page, and that is most of the work.",
+
+  "included": [
+    ("Google Business Profile", "Home health care service as the primary category, true hours, the care you offer listed one by one, real photos of your team, and regular posts. This is what wins the map."),
+    ("Service pages", "One page for each kind of care you want more of, written for the family typing the search. This is what wins the listing under the map."),
+    ("Town pages", "One page for each town your caregivers cover, so a family searching for a parent there can see you work nearby."),
+    ("Listings that match", "One name, address, and phone number across the directories Google checks and the senior care directories families use, with duplicates cleaned up."),
+    ("Review generation", "A request to families once care is settled, and replies from you on each one that never share details about a client's care."),
+    ("Your website", "Built for local search, with a click to call button up top, a page on cost, a careers page, and a structure that gets stronger every year."),
+  ],
+
+  "fit_h2": "Which home care agencies this is for",
+  "fit_yes": [
+    "An agency with a real office, licensed where your state requires it",
+    "You can staff new cases, or you want help hiring so you can",
+    "You want more of a certain kind of care, like dementia or overnight",
+    "You can give it three to six months before you judge it",
+  ],
+  "fit_no": [
+    "You need new clients this week. Ads do that faster",
+    "You want listings at addresses where nobody works",
+    "You only take referrals and want no calls from search",
+    "You want reviews traded for discounts or gifts",
+  ],
+
+  "faq": [
+    ("We get most clients from hospital and doctor referrals. Do we need this?", "Referrals still matter, and most families search your name before they call. Search also brings the families who never get a referral, the ones who find out a parent needs help on a holiday visit."),
+    ("How long until the phone rings more?", "Usually three to six months to start seeing big results. Fixing the profile and listings moves the map first. Service pages and town pages take longer and keep building."),
+    ("Most of our callers live in another state. Does local search reach them?", "Yes. People searching for care for a parent add the parent's town to the search, and Google shows agencies near that town. A good page for each town you serve is what puts you in front of them."),
+    ("We are up against big franchise brands. Can we compete?", "On the map, distance, a complete profile, and recent reviews from nearby count for a lot, and a franchise office ranks by the same rules. Pages that show your real team and how you work give families a reason to call a local agency."),
+    ("Can local search help us hire caregivers?", "Yes. Caregivers search for jobs near where they live. A careers page for each area you staff, and a profile that shows a real office and good reviews, brings in applicants along with clients."),
+    ("We offer non-medical care only. Does that change anything?", "It changes the pages. Families mix the two up, so a plain page that explains the difference helps them and helps you. If you also run a home health or hospice service, each one gets its own pages and categories."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Be the agency families call when a parent needs help.",
+  "cta_p": "Start with a free audit of your profile, your reviews, and the three agencies showing above you on the map.",
+}
+
+PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE]

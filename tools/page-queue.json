@@ -1,9 +1,8 @@
 {
   "publish": true,
   "cadence_days": 4,
-  "last_run": "2026-12-03",
+  "last_run": "2026-12-07",
   "cities": [
-    "Atlanta",
     "Miami",
     "Tampa",
     "Orlando",
@@ -18,7 +17,6 @@
     "New York"
   ],
   "industries": [
-    "home care agencies",
     "auto repair shops",
     "estate planning attorneys",
     "optometrists",
@@ -253,6 +251,18 @@
       "name": "water damage restoration companies",
       "slug": "local-seo-for-water-damage-restoration-companies",
       "date": "2026-12-03"
+    },
+    {
+      "type": "city",
+      "name": "Atlanta",
+      "slug": "local-seo-atlanta",
+      "date": "2026-12-07"
+    },
+    {
+      "type": "industry",
+      "name": "home care agencies",
+      "slug": "local-seo-for-home-care-agencies",
+      "date": "2026-12-07"
     }
   ]
 }
