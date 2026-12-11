@@ -1,9 +1,8 @@
 {
   "publish": true,
   "cadence_days": 4,
-  "last_run": "2026-12-07",
+  "last_run": "2026-12-11",
   "cities": [
-    "Miami",
     "Tampa",
     "Orlando",
     "Portland",
@@ -17,7 +16,6 @@
     "New York"
   ],
   "industries": [
-    "auto repair shops",
     "estate planning attorneys",
     "optometrists",
     "dermatologists",
@@ -263,6 +261,18 @@
       "name": "home care agencies",
       "slug": "local-seo-for-home-care-agencies",
       "date": "2026-12-07"
+    },
+    {
+      "type": "city",
+      "name": "Miami",
+      "slug": "local-seo-miami",
+      "date": "2026-12-11"
+    },
+    {
+      "type": "industry",
+      "name": "auto repair shops",
+      "slug": "local-seo-for-auto-repair-shops",
+      "date": "2026-12-11"
     }
   ]
 }

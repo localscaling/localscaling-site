@@ -1152,4 +1152,65 @@ ATLANTA = {
   "cta_p": "We map where you rank across Atlanta and the cities around it, show you which areas are within reach now, and tell you what the rest would take.",
 }
 
-PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA]
+MIAMI = {
+  "slug": "local-seo-miami",
+  "city": "Miami",
+  "short": "Miami",
+  "region": "Miami-Dade County",
+  "title": "Local SEO Agency in Miami | LocalScaling",
+  "meta": "Local SEO for Miami service businesses. We get contractors, clinics, and firms into the Google map pack and the search results under it, from Brickell to Little Havana and out to Coral Gables, Doral, Hialeah, and Kendall. Starting at $1,500/mo.",
+  "eyebrow": "Serving Miami and Miami-Dade",
+  "h1": "Local SEO agency in Miami",
+  "lede": "We get local service businesses into the map pack and the search results under it, in the Miami neighborhoods and nearby cities their customers search from. People here search by the name of their part of the county, and many of them search in Spanish.",
+
+  "why_eyebrow": "Why Miami is different",
+  "why_h2": "One county, dozens of place names, and two languages",
+  "why_paragraphs": [
+    "The City of Miami covers a small part of Miami-Dade County. Coral Gables, Doral, Hialeah, Miami Beach, and Homestead are cities of their own. Kendall and Westchester are unincorporated parts of the county with no city government, and their mailing addresses still say Miami.",
+    ("pull", "Many envelopes say Miami. The people behind them search for Kendall, Doral, or the Gables."),
+    "Spanish is spoken in homes and businesses across the county, and people search in it. A homeowner in Hialeah may type electricista cerca de mi before they ever type electrician. A business that serves customers in Spanish needs pages in Spanish too.",
+    "The highways and the bay decide how far people will look. I-95 runs north and south along the east side, the Palmetto Expressway curves through the west, and the Dolphin Expressway runs west from downtown past the airport. Miami Beach sits across the causeways. A short trip on the map can take a long time at rush hour, so most people pick someone close.",
+  ],
+
+  "search_example": "AC repair Kendall",
+  "pack_rows": [("Your company", "Air conditioning repair service · 0.7 mi"), ("Another company", "HVAC contractor · 1.9 mi"), ("Another company", "Air conditioning contractor · 2.6 mi")],
+  "organic_rows": [("AC repair and maintenance in Kendall", "yourcompany.com"), ("AC repair in Miami", "a directory"), ("Another company", "anothercompany.com")],
+  "both_intro": "When someone in Miami or a nearby city searches for what you do, Google shows the map first and the regular results under it, and both change with the place they are searching from. A business that holds a spot in both, for that place, gets the call.",
+
+  "how_h2": "Built around how Miami-Dade searches",
+  "how": [
+    ("We measure your real reach first", "We check where your profile ranks from a grid of points across the county, from Aventura down to Cutler Bay. A search from your own office says very little about the other side of the Palmetto. The plan comes from the grid."),
+    ("We build a page for each place people name", "A homeowner in Pinecrest looking for a roofer types Pinecrest, and someone in Wynwood types Wynwood. Your site and profile use the names people here actually say."),
+    ("We build Spanish pages when you serve in Spanish", "If your team speaks Spanish with customers, your main services get pages in Spanish too, so a search in Spanish finds you as easily as one in English."),
+    ("We treat each city as its own market", "Coral Gables, Doral, Hialeah, and Miami Beach have their own downtowns and their own loyalty. Each one you want gets its own page, its own reviews from customers there, and its own spot on the grid."),
+  ],
+
+  "included": [
+    ("Google Business Profile", "Categories that fit your work, the services people search for, a service area drawn around where you really go, real photos, and regular posts. This is what wins the map."),
+    ("Neighborhood and city pages", "A page for each neighborhood and nearby city you want, in English and in Spanish where you serve in both. These are what put you in the results under the map."),
+    ("Listings that match", "One name, address, and phone number on every directory Google compares, from the national ones to the Florida and trade ones."),
+    ("Review generation", "A request sent at the right moment after each job or visit, so every area you serve collects recent reviews from people who live there."),
+    ("Monthly reporting", "Your rank on the grid, area by area, what changed since last month, and how many people called."),
+    ("Your website", "Built for local search from the start, with a page for each service and each place you work. Every client gets one."),
+  ],
+
+  "areas_h2": "Areas we work across Miami-Dade",
+  "areas": ["Brickell","Downtown","Wynwood","Edgewater","Little Havana","Coconut Grove","Little Haiti","Allapattah","Coral Gables","Miami Beach","Doral","Hialeah","Miami Lakes","Westchester","Kendall","Pinecrest","Palmetto Bay","Cutler Bay","Aventura","Homestead"],
+  "areas_note": "These are a starting point. If your neighborhood or city is missing, ask and we will tell you honestly whether it is within reach.",
+  "more_cities": ["local-seo-los-angeles", "local-seo-houston", "local-seo-phoenix", "local-seo-dallas", "local-seo-san-diego", "local-seo-chicago", "local-seo-san-antonio", "local-seo-austin", "local-seo-jacksonville", "local-seo-fort-worth", "local-seo-charlotte", "local-seo-columbus", "local-seo-indianapolis", "local-seo-san-jose", "local-seo-seattle", "local-seo-denver", "local-seo-nashville", "local-seo-las-vegas", "local-seo-atlanta"],
+
+  "faq": [
+    ("You are not in Miami. Does that matter?", "No. Google looks at your location, your profile, your reviews, and your site, and none of those depend on where we sit. We run Miami campaigns remotely and report to you every month."),
+    ("How long until I see results?", "Usually three to six months to start seeing big results. Some parts of the county move faster than others, and we tell you which before you commit."),
+    ("Our address says Miami but we are in Kendall. What should our pages say?", "Both names, each where it fits. People nearby search for Kendall, and people further out search for Miami. Your profile keeps your real address, and your site gets a page for each place you want to win."),
+    ("Should our site be in Spanish too?", "If your team serves customers in Spanish, yes. The services you want most get their own Spanish pages, written the way people here say things. If nobody on the team speaks Spanish, leave it out so no one calls expecting it."),
+    ("We are in Doral. Can we show up for customers in Miami Beach?", "In the results under the map, yes, with good pages for the places you serve across the causeways. On the map, distance counts, so Doral and the areas near you come first. A second listing on the beach needs a real staffed office."),
+    ("Can one profile cover the whole county?", "No single listing reaches from Aventura to Homestead and out to Miami Beach. You win the area around your address first, then reach further with neighborhood and city pages as the profile gets stronger. A virtual office or a mailbox can get the whole profile suspended."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Find out which parts of Miami-Dade you can win.",
+  "cta_p": "We map where you rank across Miami and the cities around it, show you which areas are within reach now, and tell you what the rest would take.",
+}
+
+PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA, MIAMI]

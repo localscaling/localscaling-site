@@ -2104,4 +2104,108 @@ HOME_CARE = {
   "cta_p": "Start with a free audit of your profile, your reviews, and the three agencies showing above you on the map.",
 }
 
-PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE]
+AUTO_REPAIR = {
+  "slug": "local-seo-for-auto-repair-shops",
+  "title": "Local SEO for Auto Repair Shops | LocalScaling",
+  "meta": "Local SEO for auto repair shops. We get your shop into the Google map pack and the search results under it, for drivers looking for brakes, diagnostics, AC repair, and a mechanic they can trust near home or work. Starting at $1,500/mo.",
+  "crumb": "Auto repair shops",
+  "eyebrow": "Local SEO for auto repair shops",
+  "h1": "Local SEO for auto repair shops",
+  "lede": "A check engine light comes on during the drive home, and the driver searches for a shop before they reach the driveway. They look at the map, then read reviews and the pages under it to decide who they trust with the car. We get your shop into both places, close to where your customers live and work.",
+  "short": "auto repair shops",
+  "industry_value": "Other local service",
+  "you": "Your shop",
+
+  "pack_search": "auto repair near me",
+  "pack_rows": [("Your shop", "Auto repair shop · 0.9 mi"), ("Another shop", "Auto repair shop · 1.6 mi"), ("A tire and service chain", "Tire shop · 2.4 mi")],
+  "organic_rows": [("Brake repair, diagnostics, and AC service in your town", "yourshop.com"), ("Best auto repair shops near you", "a directory"), ("Another shop", "anothershop.com")],
+  "pack_note": "Three spots. A driver with a warning light calls one of these and asks how soon they can bring it in.",
+  "both_intro": "When a driver searches for a mechanic, Google shows the map first and the regular results under it. The driver whose car will not start calls from the map. The one planning a timing belt job or getting a second opinion reads the sites under it and compares a few shops. A shop that holds a spot in both gets the urgent call and the planned job.",
+
+  "timeline": [(1, 2, "peak", "Tax refunds"), (3, 4, "build", "Profile, pages"), (5, 8, "peak", "AC, road trips"), (9, 10, "quiet", "Reviews"), (11, 12, "peak", "Holiday trips")],
+  "timeline_start": 3,
+  "timeline_alt": "A twelve month timeline. January and February bring repairs people put off until tax refunds arrive, the profile and pages are built in March and April, May to August brings AC work and checks before road trips, September and October go to reviews, and November and December bring car checks before holiday travel and the first calls.",
+  "timeline_caption": "The general shape of a year for a repair shop. A breakdown can start a search on any day, so the profile has to be ready all year. Where winters are cold, batteries and tires take the place of AC work.",
+
+  "intent": [
+    ("mechanic near me", "A driver whose car started making a new noise and wants it looked at today", "Your Google Business Profile"),
+    ("check engine light diagnostic [city]", "Someone who wants to know what the light means before it gets worse", "A service page"),
+    ("brake repair [city]", "A driver who hears grinding every time they stop", "A service page"),
+    ("Honda repair shop [city]", "An owner who wants a shop that knows their make, outside the dealer", "A service page"),
+    ("how much does a brake job cost", "Someone checking a quote before they say yes", "A plain answer page"),
+    ("is it safe to drive with the check engine light on", "A driver deciding whether to call today or wait", "A plain answer page"),
+  ],
+
+  "why_eyebrow": "Why auto repair is different",
+  "why_h2": "The driver is deciding who to trust with a big bill",
+  "why_paragraphs": [
+    "Most people know little about what is wrong with their car, and they know it. They worry about paying for work they do not need. So before they call, they read reviews, look at photos of the shop, and check whether the site explains the work in plain words.",
+    "There are two kinds of searches. One is urgent: a car that will not start, a warning light, brakes that grind. That driver calls from the map and wants to know how soon you can look at it. The other is planned: a timing belt, a second opinion on a dealer quote, a shop to stick with. That driver reads the pages under the map.",
+    ("pull", "Drivers pick the shop that explains the work. They come back to the one that called before doing more."),
+    "The competition is close by. Dealers, tire chains, and quick lube shops show up for the same searches, often a short drive away. An independent shop wins with reviews that name the repair, a page for each service and make, and a profile that shows the people who do the work.",
+  ],
+
+  "leaks_h2": "Six things we find on most auto repair shop profiles",
+  "leaks_intro": "Each one looks minor. Together they send the driver to the shop down the road.",
+  "leaks": [
+    ("A category that does not match the work", "Auto repair shop fits most general shops. Brake shop, tire shop, oil change service, or transmission shop belong as extra categories only for work you really do."),
+    ("One services page for everything", "Brakes, diagnostics, AC, suspension, and engine work in one long list. Google picks one page to show for a search, and a list is a weak match for each one."),
+    ("Nothing about the makes you work on", "Owners of European cars, hybrids, or diesel trucks search for a shop that knows them. A shop that never says which makes it works on loses those calls to the dealer."),
+    ("Hours that are wrong", "A driver with a dead battery calls the shop the map says is open. Hours that are off, holidays included, send them to a locked door and a bad review."),
+    ("Photos of nothing", "A logo and a stock picture of a wrench. Real photos of your bays, your techs, and the front counter tell a nervous driver who will work on the car."),
+    ("Reviews that stopped", "A pile from years ago and nothing since. Drivers read the recent ones, and a steady flow that mentions the actual repair does more than an old pile."),
+  ],
+
+  "how_h2": "Built around how drivers pick a repair shop",
+  "how": [
+    ("We set up the categories and the profile", "Auto repair shop or mechanic as the primary category, extra categories only for work you really do, true hours including holidays, your services listed one by one, and real photos of the shop."),
+    ("We build a page for each repair", "Brakes, diagnostics, AC, suspension, transmission, and maintenance, only for what you do. Each one gets its own page. Those pages are what put you in the results under the map."),
+    ("We build pages for the makes you know", "If you specialize in certain makes, each one gets a page written for the owner looking for a shop outside the dealer."),
+    ("We answer the questions drivers ask first", "How you quote, whether you call before doing more work, how long a job usually takes, and how your warranty works if you offer one. Plain answers bring in drivers who are still comparing shops."),
+    ("We cover the areas around the shop", "One page for each nearby town or neighborhood you want, so a driver there can see you are close. Your profile keeps your real address."),
+    ("We report calls and booked jobs", "Each month you see where you rank around the shop, how that moved, and how many drivers called or booked. Traffic stays off the report because no car gets fixed from traffic."),
+  ],
+
+  "searches_h2": "What your next customer is typing",
+  "searches": ["mechanic near me", "auto repair near me", "car repair shop", "auto repair shop near me", "car mechanic", "brake repair near me", "oil change near me", "check engine light diagnostic"],
+  "specialty_searches": ["transmission repair", "car AC repair", "wheel alignment", "timing belt replacement", "car battery replacement", "suspension repair", "hybrid car repair", "European auto repair", "diesel truck repair", "pre-purchase car inspection", "second opinion car repair", "Honda repair shop"],
+  "searches_note": "Add your town or neighborhood to any of these and that is the search. The specialty ones have fewer shops after them, and the drivers who type them often turn into regulars. Each one needs its own page, and that is most of the work.",
+
+  "included": [
+    ("Google Business Profile", "The right primary category, true hours, each service listed, real photos of the bays and the team, and regular posts. This is what wins the map."),
+    ("Service pages", "One page for each repair you want more of, and for each make you specialize in, written for the driver typing the search. This is what wins the listing under the map."),
+    ("Area pages", "One page for each nearby town or neighborhood you want, so drivers there can see the shop is close."),
+    ("Listings that match", "One name, address, and phone number across the directories Google checks and the car repair sites drivers use, with duplicates cleaned up."),
+    ("Review generation", "A request after each pickup, and a reply from you on every review, the hard ones included."),
+    ("Your website", "Built for local search, with a click to call button and a booking link up top, and a structure that gets stronger every year."),
+  ],
+
+  "fit_h2": "Which auto repair shops this is for",
+  "fit_yes": [
+    "An independent shop with a real address and bays you can fill",
+    "You want more of a certain kind of work, like diagnostics or a make you know well",
+    "You can ask customers for a review when they pick up the car",
+    "You can give it three to six months before you judge it",
+  ],
+  "fit_no": [
+    "You need cars in the bays this week. Ads do that faster",
+    "You want listings at addresses where nobody works",
+    "You want reviews traded for a discount on the next oil change",
+    "You are booked weeks out and cannot take more work",
+  ],
+
+  "faq": [
+    ("Most of our customers come from word of mouth. Do we need this?", "Word of mouth still matters, and most of those people search your name before they call. Search brings the drivers who have no one to ask, like someone new to town or a car that broke down far from home."),
+    ("How long until the phone rings more?", "Usually three to six months to start seeing big results. Fixing the profile, hours, and listings moves the map first. Service pages take longer and keep building."),
+    ("Can we compete with dealers and the big chains?", "On the map, distance, a complete profile, and recent reviews from nearby count for a lot, and a chain location ranks by the same rules. Reviews that name real repairs and a page for each service give drivers a reason to pick an independent shop."),
+    ("We specialize in a few makes. Should the site say so?", "Yes. Owners of those cars search by make, and fewer shops go after those searches. Each make you want more of gets its own page."),
+    ("Should we post prices on the site?", "You do not need a price list. A page that explains how you quote, when you call before doing more, and what a diagnosis includes answers the worry behind the question."),
+    ("What about bad reviews?", "Every shop gets a few. A calm, short reply that offers to make it right shows the next driver how you treat people, and a steady flow of new reviews matters more than one bad one."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Be the shop drivers call when the light comes on.",
+  "cta_p": "Start with a free audit of your profile, your reviews, and the three shops showing above you on the map.",
+}
+
+PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE, AUTO_REPAIR]
