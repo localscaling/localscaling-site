@@ -1213,4 +1213,66 @@ MIAMI = {
   "cta_p": "We map where you rank across Miami and the cities around it, show you which areas are within reach now, and tell you what the rest would take.",
 }
 
-PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA, MIAMI]
+TAMPA = {
+  "slug": "local-seo-tampa",
+  "city": "Tampa",
+  "short": "Tampa",
+  "region": "Hillsborough County",
+  "title": "Local SEO Agency in Tampa | LocalScaling",
+  "meta": "Local SEO for Tampa service businesses. We get contractors, clinics, and firms into the Google map pack and the search results under it, from South Tampa to Seminole Heights and out to Brandon, Riverview, Carrollwood, and Wesley Chapel. Starting at $1,500/mo.",
+  "eyebrow": "Serving Tampa and Hillsborough County",
+  "h1": "Local SEO agency in Tampa",
+  "lede": "We get local service businesses into the map pack and the search results under it, in the parts of Tampa and Hillsborough County where their customers live. People here say Tampa Bay when they talk about the region. When they need someone at the house, they search much closer to home.",
+
+  "why_eyebrow": "Why Tampa is different",
+  "why_h2": "Tampa Bay is one region and several separate markets",
+  "why_paragraphs": [
+    "Tampa sits on one side of the bay. St. Petersburg and Clearwater sit on the other, in Pinellas County. Three roads cross the water between them: the Gandy Bridge, the Howard Frankland Bridge, and the Courtney Campbell Causeway. A business can call itself a Tampa Bay company and still be a stranger on the map across the bridge.",
+    ("pull", "Tampa Bay looks good on the truck. The customer types Brandon, Westchase, or South Tampa."),
+    "Hillsborough County has only three cities: Tampa, Temple Terrace, and Plant City. Brandon, Riverview, Carrollwood, Westchase, and Town 'n' Country are communities outside all three. Each has a name people use every day, and that name is what goes in the search bar.",
+    "The city itself splits too. South Tampa runs down the peninsula, Seminole Heights sits north of downtown, and New Tampa is far enough out that it borders Wesley Chapel in Pasco County. A tree service that shows up well in Hyde Park can be missing from the map in New Tampa, and both searches happen inside the same city.",
+    "Storm season adds its own rush. When a hurricane is in the Gulf, people start looking for tree crews, roofers, and insurance agents, and after it passes they look for help with the cleanup. The businesses that show up that week did the work on their profile and site long before it.",
+  ],
+
+  "search_example": "tree service Seminole Heights",
+  "pack_rows": [("Your company", "Tree service · 0.8 mi"), ("Another company", "Tree service · 1.5 mi"), ("Another company", "Tree service · 2.7 mi")],
+  "organic_rows": [("Tree trimming and removal in Seminole Heights", "yourcompany.com"), ("Tree services in Tampa", "a directory"), ("Another company", "anothercompany.com")],
+  "both_intro": "When someone in Tampa or a nearby community searches for what you do, Google shows the map first and the regular results under it, and both change with the place they are searching from. A business that holds a spot in both, for that place, gets the call.",
+
+  "how_h2": "Built around how Tampa searches",
+  "how": [
+    ("We measure your real reach first", "We check where your profile ranks from a grid of points across the county, from New Tampa down to Riverview. A search from your own office says very little about the other end of the county. The plan comes from the grid."),
+    ("We pick your side of the bay", "Hillsborough and Pinellas get planned as two markets. We win the side your office is on first. If you work both, the other side gets its own pages and a longer runway."),
+    ("We build a page for each community people name", "A family in Riverview looking for a pediatric dentist types Riverview, and a homeowner on Davis Islands types Davis Islands. Your site and profile use the names people here actually say."),
+    ("We get storm pages up before the season", "If your trade gets calls around a hurricane, the pages for that work go live months ahead, so Google has time to find them before anyone needs them."),
+  ],
+
+  "included": [
+    ("Google Business Profile", "Categories that fit your work, each service listed, a service area that matches where your crews or patients really are, real photos, and regular posts. This is what wins the map."),
+    ("Neighborhood and community pages", "A page for each part of Tampa and each nearby community you want, written for the people who live there. These are what put you in the results under the map."),
+    ("Listings that match", "One name, address, and phone number on every directory Google compares, from the national ones to the Florida and trade ones."),
+    ("Review generation", "A request sent at the right moment after each job or visit, so every area you serve collects recent reviews from people who live there."),
+    ("Monthly reporting", "Your rank on the grid, area by area, what changed since last month, and how many people called."),
+    ("Your website", "Built for local search from the start, with a page for each service and each place you work. Every client gets one."),
+  ],
+
+  "areas_h2": "Areas we work across Tampa and nearby communities",
+  "areas": ["Downtown","Channel District","Ybor City","Hyde Park","South Tampa","Davis Islands","Palma Ceia","Westshore","West Tampa","Tampa Heights","Seminole Heights","New Tampa","Temple Terrace","Carrollwood","Westchase","Town 'n' Country","Brandon","Riverview","Plant City","Wesley Chapel"],
+  "areas_note": "These are a starting point. If your neighborhood or community is missing, ask and we will tell you honestly whether it is within reach.",
+  "more_cities": ["local-seo-los-angeles", "local-seo-houston", "local-seo-phoenix", "local-seo-dallas", "local-seo-san-diego", "local-seo-chicago", "local-seo-san-antonio", "local-seo-austin", "local-seo-jacksonville", "local-seo-fort-worth", "local-seo-charlotte", "local-seo-columbus", "local-seo-indianapolis", "local-seo-san-jose", "local-seo-seattle", "local-seo-denver", "local-seo-nashville", "local-seo-las-vegas", "local-seo-atlanta", "local-seo-miami"],
+
+  "faq": [
+    ("You are not in Tampa. Does that matter?", "No. Google looks at your location, your profile, your reviews, and your site, and none of those depend on where we sit. We run Tampa campaigns remotely and report to you every month."),
+    ("How long until I see results?", "Usually three to six months to start seeing big results. Some parts of the county move faster than others, and we tell you which before you commit."),
+    ("Should our site say Tampa or Tampa Bay?", "Both can appear, and neither does the whole job. People looking for someone nearby type the city or their own community, so those names go on the pages that need to rank. Tampa Bay works fine as a description of the region you cover."),
+    ("We are in Tampa. Can we show up for customers in St. Petersburg?", "In the results under the map, yes, with good pages for the places you serve over there. On the map, distance counts, so your side of the bay comes first. A second listing in Pinellas needs a real staffed office."),
+    ("We are in Brandon. Do we need a Tampa page?", "Usually, if you work in the city. Your Brandon page comes first, because that is where your profile is strongest. Then we add pages for the parts of Tampa you want, starting with the closest."),
+    ("Can one profile cover the whole county?", "No single listing reaches from New Tampa to Riverview and out to Plant City. You win the area around your address first, then reach further with neighborhood and community pages as the profile gets stronger. A virtual office or a mailbox can get the whole profile suspended."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Find out which parts of Tampa you can win.",
+  "cta_p": "We map where you rank across Tampa and the communities around it, show you which areas are within reach now, and tell you what the rest would take.",
+}
+
+PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA, MIAMI, TAMPA]

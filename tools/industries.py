@@ -2208,4 +2208,109 @@ AUTO_REPAIR = {
   "cta_p": "Start with a free audit of your profile, your reviews, and the three shops showing above you on the map.",
 }
 
-PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE, AUTO_REPAIR]
+ESTATE_PLANNING = {
+  "slug": "local-seo-for-estate-planning-attorneys",
+  "title": "Local SEO for Estate Planning Attorneys | LocalScaling",
+  "meta": "Local SEO for estate planning attorneys. We get your firm into the Google map pack and the search results under it, for families looking for help with wills, trusts, powers of attorney, and probate near home. Starting at $1,500/mo.",
+  "crumb": "Estate planning attorneys",
+  "eyebrow": "Local SEO for estate planning attorneys",
+  "h1": "Local SEO for estate planning attorneys",
+  "lede": "Most people put off a will for years. Then a baby arrives, a parent gets sick, or a trip is coming up, and they search for a lawyer close to home. We get your firm onto the map and into the results under it, so you are there when they finally look.",
+  "short": "estate planning firms",
+  "industry_value": "Legal",
+  "you": "Your firm",
+
+  "pack_search": "estate planning attorney near me",
+  "pack_rows": [("Your firm", "Estate planning attorney · 1.1 mi"), ("Another firm", "Elder law attorney · 1.9 mi"), ("Another firm", "Law firm · 3.2 mi")],
+  "organic_rows": [("Wills, trusts, and probate in your town", "yourfirm.com"), ("Best estate planning lawyers near you", "a directory"), ("Another firm", "anotherfirm.com")],
+  "pack_note": "Three spots. A couple who just had their first child calls one of these to ask about a will.",
+  "both_intro": "When someone searches for an estate planning lawyer, Google shows the map first and the regular results under it. A daughter who was just named executor wants help soon and calls from the map. A couple weighing a will against a trust reads the sites under it, sometimes for weeks, before they book. A firm that holds a spot in both meets each of them.",
+
+  "timeline": [(1, 3, "peak", "New year plans"), (4, 5, "build", "Profile, pages"), (6, 8, "peak", "Summer trips"), (9, 10, "quiet", "Reviews"), (11, 12, "peak", "Family visits")],
+  "timeline_start": 4,
+  "timeline_alt": "A twelve month timeline. January to March bring people who resolved to get a will done, the profile and pages are built in April and May, June to August bring parents who want papers signed before a trip, September and October go to reviews, and November and December bring families who talked things over at the holidays.",
+  "timeline_caption": "The general shape of a year for an estate planning firm. Probate and illness follow no calendar, so those calls come in every month and the build can start any time.",
+
+  "intent": [
+    ("estate planning attorney near me", "Someone who has decided to get it done and wants a lawyer close by", "Your Google Business Profile"),
+    ("probate lawyer [county]", "A son or daughter who was just named executor and has never done this", "A service page"),
+    ("living trust attorney [city]", "A homeowner who wants to spare their family a court process", "A service page"),
+    ("special needs trust lawyer", "Parents planning for a child who will need care as an adult", "A service page"),
+    ("do I need a will or a trust", "Someone at the start, trying to learn which one fits", "A plain answer page"),
+    ("what does an executor do", "Someone who just lost a parent and found their name in the will", "A plain answer page"),
+  ],
+
+  "why_eyebrow": "Why estate planning is different",
+  "why_h2": "Nobody has to call today, until something happens",
+  "why_paragraphs": [
+    "A will has no due date. People know they need one and let it slide until life pushes them: a new baby, a house, a second marriage, a diagnosis, a funeral. The search happens in that short window, and the firm they find then is usually the one they call.",
+    "Two very different people are searching. One is planning ahead and has time to compare. They want to know what a trust does, what the meeting is like, and whether a form from the internet would do the same job. The other just lost someone. They are grieving, they have a stack of papers, and they need a lawyer who knows the local probate court.",
+    ("pull", "One person is planning ahead. The other is holding a death certificate. They need different pages."),
+    "Referrals matter here, from financial advisors, accountants, and past clients. Most referred people still look you up before they call. They read your reviews and your site, and if either looks thin, they keep looking. State bars also limit how lawyers advertise, so we write inside those rules and an attorney at your firm approves every page.",
+  ],
+
+  "leaks_h2": "Six things we find on most estate planning profiles",
+  "leaks_intro": "Each one looks minor. Together they send the family to another firm.",
+  "leaks": [
+    ("The wrong primary category", "Google has Estate planning attorney, Probate attorney, and Elder law attorney as separate categories. A firm listed only as Law firm tells Google very little about what it does."),
+    ("Planning and probate on one page", "Wills, trusts, powers of attorney, and probate in one list. A parent writing a first will and a grieving executor land on the same page, and it speaks to neither of them."),
+    ("Legal words with no explanation", "Pour-over will, testamentary trust, letters of administration. People search in plain words, and they leave a page that makes them feel lost."),
+    ("No answer to the online form question", "Many visitors have a cheap will kit open in another tab. A site that never explains what a lawyer adds loses them to it."),
+    ("Nothing about the first meeting", "People do not know what to bring, how long it takes, or whether both spouses should come. That doubt is enough to put it off for another year."),
+    ("Few reviews, all old", "Planning clients are often happy and rarely asked. A profile with a handful of old reviews looks quiet next to a firm that asks each time."),
+  ],
+
+  "how_h2": "Built around how families find an estate lawyer",
+  "how": [
+    ("We set up the categories and the profile", "Estate planning attorney as the primary for most firms. Probate attorney or Elder law attorney as extras only if you take that work. Each service listed, true hours, and real photos of the people a family will meet."),
+    ("We build a page for each kind of work", "Wills, living trusts, powers of attorney, health care directives, special needs trusts, and probate, only for what you handle. Those pages are what put you in the results under the map."),
+    ("We write probate pages for the person who just lost someone", "What happens first, what an executor is responsible for, and what to bring when they call. The tone is calm and the phone number is easy to find."),
+    ("We answer the questions people ask before they book", "Will or trust, what happens without a will, when to update an old plan, and what a lawyer does that a form cannot. An attorney at your firm checks each answer against your state's law before it goes up."),
+    ("We cover the counties and towns you serve", "Probate runs through a local court, so people search by county. Each county or town you want gets its own page, and your profile keeps your real address."),
+    ("We report calls and consultations", "Each month you see where you rank around the office, how that moved, and how many people called or booked. Traffic stays off the report because a visit never signed a will."),
+  ],
+
+  "searches_h2": "What your next client is typing",
+  "searches": ["estate planning attorney near me", "will lawyer near me", "trust attorney near me", "probate lawyer near me", "lawyer to write a will", "power of attorney lawyer", "estate lawyer", "living trust lawyer"],
+  "specialty_searches": ["special needs trust attorney", "elder law attorney", "Medicaid planning lawyer", "trust administration lawyer", "estate planning for blended families", "estate planning for business owners", "guardianship attorney", "health care directive", "update an old will", "small estate probate", "out of state executor", "estate planning for new parents"],
+  "searches_note": "Add your city or county to any of these and that is the search. The specialty ones have fewer firms after them, and each one tells you what the family is dealing with. Each needs its own page, and that is most of the work.",
+
+  "included": [
+    ("Google Business Profile", "The right primary category, each service listed, true hours, real photos of your office and attorneys, and posts all year. This is what wins the map."),
+    ("Service pages", "One page for each kind of planning or probate work you want more of, in plain words and approved by an attorney. This is what wins the listing under the map."),
+    ("County and town pages", "One page for each county or town you serve, so a family there can find you before they settle on someone else."),
+    ("Listings that match", "One name, address, and phone number across the directories Google checks, the legal ones included, with old firm names cleaned up."),
+    ("Review generation", "A careful request once the papers are signed, worded to fit your state bar's rules, and short replies that never reveal anything about a family."),
+    ("Your website", "Built for local search, with a call button and a way to book up top, your attorneys, and a structure that gets stronger every year."),
+  ],
+
+  "fit_h2": "Which estate planning firms this is for",
+  "fit_yes": [
+    "A firm with a real office and attorneys who do this work every week",
+    "You want more of a certain matter, like trusts or probate",
+    "An attorney can spare a little time to approve pages",
+    "You can give it three to six months before you judge it",
+  ],
+  "fit_no": [
+    "You need a full calendar this week. Ads do that faster",
+    "You want a listing in a county where nobody works",
+    "You want to scare people into signing",
+    "Estate planning is a side service you rarely take on",
+  ],
+
+  "faq": [
+    ("Most of our clients come from advisors and past clients. Do we need this?", "Keep those referrals. Most of those people look you up before they call, and a thin profile can lose them. Search also brings the families who have no advisor to ask."),
+    ("How long until the phone rings more?", "Usually three to six months to start seeing big results. Fixing the profile and listings moves the map first. Service pages take longer and keep building."),
+    ("How do we compete with online will kits?", "Those sites rarely show on the map, because the map is for local offices. Under it, a page that explains what a lawyer catches and a form misses gives people a fair reason to call you."),
+    ("Should we go after planning or probate first?", "Whichever you want more of. Probate callers tend to act sooner. Planning clients take longer to decide and read more. Each gets its own pages, so you can grow one without hiding the other."),
+    ("Should each attorney have a Google profile?", "Sometimes. Google allows one for a lawyer who meets clients, with rules for how it is named. In a small firm it can end up competing with the firm's own listing. We look at your case and decide with you."),
+    ("I work from home and meet clients at their house. Can I be on the map?", "Often, yes. Google lets a business that travels to its clients hide its address and show a service area. A rented mailbox or virtual office is against the rules and can get the profile suspended."),
+    ("Who writes the legal content?", "We write the pages in plain words, and an attorney at your firm approves every one. Nothing about your state's law, your fees, or timelines goes up until you have confirmed it."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Be the firm they find when they finally look.",
+  "cta_p": "Start with a free audit of your profile, your reviews, and the three firms showing above you on the map.",
+}
+
+PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE, AUTO_REPAIR, ESTATE_PLANNING]
