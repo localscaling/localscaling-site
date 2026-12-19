@@ -1275,4 +1275,66 @@ TAMPA = {
   "cta_p": "We map where you rank across Tampa and the communities around it, show you which areas are within reach now, and tell you what the rest would take.",
 }
 
-PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA, MIAMI, TAMPA]
+ORLANDO = {
+  "slug": "local-seo-orlando",
+  "city": "Orlando",
+  "short": "Orlando",
+  "region": "Orange County",
+  "title": "Local SEO Agency in Orlando | LocalScaling",
+  "meta": "Local SEO for Orlando service businesses. We get contractors, clinics, and firms into the Google map pack and the search results under it, from College Park to Lake Nona and out to Winter Park, Dr. Phillips, Kissimmee, and Lake Mary. Starting at $1,500/mo.",
+  "eyebrow": "Serving Orlando and Central Florida",
+  "h1": "Local SEO agency in Orlando",
+  "lede": "We get local service businesses into the map pack and the search results under it, in the parts of Central Florida where their customers live. Most of those customers live outside the City of Orlando, and they search by the name of their own town or neighborhood.",
+
+  "why_eyebrow": "Why Orlando is different",
+  "why_h2": "A small city in the middle of a big metro",
+  "why_paragraphs": [
+    "The City of Orlando is one piece of a metro that spreads across Orange, Seminole, Osceola, and Lake counties. Winter Park, Kissimmee, Sanford, and Apopka are cities of their own. Dr. Phillips and Pine Hills are unincorporated, and plenty of addresses there still say Orlando.",
+    ("pull", "The address says Orlando. The customer types Dr. Phillips, Lake Nona, or Winter Park."),
+    "The theme parks and International Drive bring in a huge number of visitors, and most of their searches have nothing to do with a plumber or a dentist. The people who call a local service business live here and search from home. We build for them.",
+    "I-4 cuts through the middle, and toll roads carry the rest: the 408 runs east and west across the city, the 417 swings around the east side, and the 429 runs up the west side. People here think in drive time. A company across I-4 at rush hour feels far away, so most people pick someone close.",
+    "Spanish is common across Central Florida, and around Kissimmee and the rest of Osceola County you hear it everywhere. A family there may search in Spanish first. If your team serves customers in Spanish, your pages should too.",
+  ],
+
+  "search_example": "pest control Lake Nona",
+  "pack_rows": [("Your company", "Pest control service · 0.9 mi"), ("Another company", "Pest control service · 1.8 mi"), ("Another company", "Pest control service · 3.0 mi")],
+  "organic_rows": [("Pest control and termite treatment in Lake Nona", "yourcompany.com"), ("Pest control in Orlando", "a directory"), ("Another company", "anothercompany.com")],
+  "both_intro": "When someone in Orlando or a nearby town searches for what you do, Google shows the map first and the regular results under it, and both change with the place they are searching from. A business that holds a spot in both, for that place, gets the call.",
+
+  "how_h2": "Built around how Central Florida searches",
+  "how": [
+    ("We measure your real reach first", "We check where your profile ranks from a grid of points across the metro, from Sanford down to Kissimmee. A search from your own office says very little about the far side of I-4. The plan comes from the grid."),
+    ("We build a page for each place people name", "A homeowner in Baldwin Park looking for an electrician types Baldwin Park, and a family in Oviedo types Oviedo. Your site and profile use the names people here actually say."),
+    ("We plan each county as its own market", "Seminole, Osceola, and the west side of Orange County each have their own towns and their own habits. We win the area around your office first, then add the next county with its own pages and reviews."),
+    ("We build Spanish pages when you serve in Spanish", "If your team speaks Spanish with customers, your main services get pages in Spanish too, so a search in Spanish finds you as easily as one in English."),
+  ],
+
+  "included": [
+    ("Google Business Profile", "Categories that fit your work, each service listed, a service area that matches where you really go, real photos, and regular posts. This is what wins the map."),
+    ("Neighborhood and town pages", "A page for each part of Orlando and each nearby town you want, in English and in Spanish where you serve in both. These are what put you in the results under the map."),
+    ("Listings that match", "One name, address, and phone number on every directory Google compares, from the national ones to the Florida and trade ones."),
+    ("Review generation", "A request sent at the right moment after each job or visit, so every area you serve collects recent reviews from people who live there."),
+    ("Monthly reporting", "Your rank on the grid, area by area, what changed since last month, and how many people called."),
+    ("Your website", "Built for local search from the start, with a page for each service and each place you work. Every client gets one."),
+  ],
+
+  "areas_h2": "Areas we work across Orlando and nearby towns",
+  "areas": ["Downtown Orlando","Thornton Park","Lake Eola Heights","College Park","Audubon Park","Baldwin Park","Mills 50","Delaney Park","MetroWest","Lake Nona","Winter Park","Maitland","Dr. Phillips","Windermere","Winter Garden","Apopka","Altamonte Springs","Lake Mary","Oviedo","Kissimmee"],
+  "areas_note": "These are a starting point. If your neighborhood or town is missing, ask and we will tell you honestly whether it is within reach.",
+  "more_cities": ["local-seo-los-angeles", "local-seo-houston", "local-seo-phoenix", "local-seo-dallas", "local-seo-san-diego", "local-seo-chicago", "local-seo-san-antonio", "local-seo-austin", "local-seo-jacksonville", "local-seo-fort-worth", "local-seo-charlotte", "local-seo-columbus", "local-seo-indianapolis", "local-seo-san-jose", "local-seo-seattle", "local-seo-denver", "local-seo-nashville", "local-seo-las-vegas", "local-seo-atlanta", "local-seo-miami", "local-seo-tampa"],
+
+  "faq": [
+    ("You are not in Orlando. Does that matter?", "No. Google looks at your location, your profile, your reviews, and your site, and none of those depend on where we sit. We run Orlando campaigns remotely and report to you every month."),
+    ("How long until I see results?", "Usually three to six months to start seeing big results. Some parts of the metro move faster than others, and we tell you which before you commit."),
+    ("Our address says Orlando but we are in Dr. Phillips. What should our pages say?", "Both names, each where it fits. People nearby search for Dr. Phillips, and people further out search for Orlando. Your profile keeps your real address, and your site gets a page for each place you want to win."),
+    ("Do tourists matter for a business like ours?", "Rarely. Visitors search for places to eat and things to do. Your customers are the people who live here, so the pages, the reviews, and the grid all point at them."),
+    ("We are in Kissimmee. Can we show up for customers in Orlando?", "In the results under the map, yes, with good pages for the parts of Orlando you serve. On the map, distance counts, so Kissimmee and the areas near you come first. A second listing up north needs a real staffed office."),
+    ("Can one profile cover the whole metro?", "No single listing reaches from Sanford to Kissimmee and out to Winter Garden. You win the area around your address first, then reach further with neighborhood and town pages as the profile gets stronger. A virtual office or a mailbox can get the whole profile suspended."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Find out which parts of Orlando you can win.",
+  "cta_p": "We map where you rank across Orlando and the towns around it, show you which areas are within reach now, and tell you what the rest would take.",
+}
+
+PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA, MIAMI, TAMPA, ORLANDO]

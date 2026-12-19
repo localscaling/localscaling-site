@@ -2313,4 +2313,109 @@ ESTATE_PLANNING = {
   "cta_p": "Start with a free audit of your profile, your reviews, and the three firms showing above you on the map.",
 }
 
-PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE, AUTO_REPAIR, ESTATE_PLANNING]
+OPTOMETRISTS = {
+  "slug": "local-seo-for-optometrists",
+  "title": "Local SEO for Optometrists | LocalScaling",
+  "meta": "Local SEO for optometrists and eye care practices. We get your practice into the Google map pack and the search results under it, for patients looking for eye exams, contact lenses, kids' exams, and medical eye care near home. Starting at $1,500/mo.",
+  "crumb": "Optometrists",
+  "eyebrow": "Local SEO for optometrists",
+  "h1": "Local SEO for optometrists",
+  "lede": "People look for an eye doctor when their benefits reset, when school starts, or when an eye turns red overnight. Most of them type eye doctor near me and pick from the map. We get your practice onto the map and into the results under it, so you are the one they book.",
+  "short": "optometry practices",
+  "industry_value": "Other health",
+  "you": "Your practice",
+
+  "pack_search": "eye doctor near me",
+  "pack_rows": [("Your practice", "Optometrist · 0.9 mi"), ("Another practice", "Eye care center · 1.6 mi"), ("A chain optical store", "Optician · 2.4 mi")],
+  "organic_rows": [("Eye exams, contact lenses, and glasses in your town", "yourpractice.com"), ("Best eye doctors near you", "a directory"), ("Another practice", "anotherpractice.com")],
+  "pack_note": "Three spots. A parent whose child just failed the school vision check calls one of these.",
+  "both_intro": "When someone searches for an eye doctor, Google shows the map first and the regular results under it. A person with an itchy red eye calls from the map and wants to be seen today. A patient with new benefits reads the sites under it to see who takes their plan and who has frames they like. A practice that holds a spot in both books each of them.",
+
+  "timeline": [(1, 2, "peak", "New benefits"), (3, 4, "build", "Profile, pages"), (5, 6, "quiet", "Reviews"), (7, 8, "peak", "School exams"), (9, 10, "build", "Service pages"), (11, 12, "peak", "Benefits end")],
+  "timeline_start": 3,
+  "timeline_alt": "A twelve month timeline. January and February bring patients whose vision benefits just reset, the profile and pages are built in March and April, May and June go to reviews, July and August bring back to school exams, service pages are added in September and October, and November and December bring patients who want to use their benefits before the year ends.",
+  "timeline_caption": "The general shape of a year for an optometry practice. Red eyes, scratches, and lost contacts follow no calendar, so those calls come in every month and the build can start any time.",
+
+  "intent": [
+    ("eye doctor near me", "Someone due for an exam who wants a practice close to home or work", "Your Google Business Profile"),
+    ("optometrist that takes [vision plan]", "A patient with new benefits who wants to use them", "An insurance page"),
+    ("pink eye doctor [city]", "A parent whose child woke up with a red, crusty eye", "A service page"),
+    ("kids eye exam [city]", "A parent getting ready for the school year", "A service page"),
+    ("dry eye treatment [city]", "Someone whose eyes burn by the end of every workday", "A service page"),
+    ("optometrist or ophthalmologist", "Someone who is not sure which kind of eye doctor to call", "A plain answer page"),
+  ],
+
+  "why_eyebrow": "Why optometry is different",
+  "why_h2": "An exam room and a frame wall under one roof",
+  "why_paragraphs": [
+    "A practice is two businesses at once. Patients search for exams, and they also search for glasses and contacts. On the map you share the space with chain stores in shopping centers, and online glasses sellers sit in the results under it. A practice that only talks about frames looks like one more store.",
+    "Benefits drive a lot of the calendar. Many people only book when they know their plan covers it, and the first thing they check is whether you take that plan. Some do not know their medical insurance can cover an eye problem when their vision plan cannot.",
+    ("pull", "A red eye on a Tuesday morning is a booked visit, if the patient knows you treat it."),
+    "Medical eye care is where many practices go quiet online. Dry eye, pink eye, a scratch, a piece of metal in the eye, flashes and floaters. Plenty of patients head to urgent care because nobody told them their optometrist sees these. Scope of practice differs by state, so a doctor at your practice approves what each page says you treat.",
+  ],
+
+  "leaks_h2": "Six things we find on most optometry profiles",
+  "leaks_intro": "Each one looks minor. Together they send the patient to the chain store down the road.",
+  "leaks": [
+    ("The wrong primary category", "Google has Optometrist, Eye care center, Optician, and Ophthalmologist as separate categories. A practice listed as Optician or a store category reads like a place to buy glasses."),
+    ("No list of plans you take", "The patient wants to know before they call. A profile and site that never name the plans send them to a practice that does."),
+    ("Medical eye care nowhere on the site", "Exams, frames, and contacts, and nothing about dry eye or red eyes. Google cannot show you for a problem your pages never mention."),
+    ("Frames in every photo", "Rows of glasses and no exam room, no equipment, and no doctors. Patients want to see who will look at their eyes."),
+    ("Hours that do not match the front desk", "Optical hours listed for the whole practice, or holiday closures never added. A patient who shows up to a locked door leaves a review about it."),
+    ("Few reviews, all old", "Exam patients are often happy and rarely asked. A profile with a handful of old reviews looks quiet next to a chain with hundreds."),
+  ],
+
+  "how_h2": "Built around how patients find an eye doctor",
+  "how": [
+    ("We set up the categories and the profile", "Optometrist as the primary for most practices. Eye care center, Optician, or Contact lenses supplier as extras only where they fit. Each service listed, true hours, and real photos of your exam rooms and doctors."),
+    ("We build a page for each kind of care", "Eye exams, kids' exams, contact lens fittings, dry eye, myopia control, and urgent eye care, only for what you offer. Those pages are what put you in the results under the map."),
+    ("We put your plans where patients look", "A plain page listing the vision and medical plans you accept, linked from the profile. Your front desk confirms the list before it goes up, and again when it changes."),
+    ("We answer the questions patients ask before they book", "Optometrist or ophthalmologist, how often kids need exams, what an exam covers, and whether a red eye can wait. A doctor at your practice checks each answer before it goes up."),
+    ("We cover the neighborhoods you draw from", "Patients pick an eye doctor near home, work, or school. Each nearby neighborhood or town you want gets its own page, and your profile keeps your real address."),
+    ("We report calls and booked exams", "Each month you see where you rank around the office, how that moved, and how many people called or booked. Traffic stays off the report because a visit never filled an exam chair."),
+  ],
+
+  "searches_h2": "What your next patient is typing",
+  "searches": ["eye doctor near me", "optometrist near me", "eye exam near me", "contact lens exam near me", "glasses near me", "eye doctor open Saturday", "walk in eye exam", "eye doctor that takes my insurance"],
+  "specialty_searches": ["dry eye treatment", "myopia control for kids", "pediatric eye exam", "pink eye treatment", "eye emergency near me", "diabetic eye exam", "scleral lenses", "ortho-k", "vision therapy", "low vision exam", "sports eye exam", "contacts for astigmatism"],
+  "searches_note": "Add your city or neighborhood to any of these and that is the search. The specialty ones have fewer practices after them, and each one tells you what the patient needs. Each needs its own page, and that is most of the work.",
+
+  "included": [
+    ("Google Business Profile", "The right primary category, each service listed, true hours, real photos of your exam rooms and doctors, and posts all year. This is what wins the map."),
+    ("Service pages", "One page for each kind of care you want more of, written in plain words and approved by a doctor. This is what wins the listing under the map."),
+    ("Neighborhood and town pages", "One page for each area you draw patients from, so a family there finds you before the chain store."),
+    ("Listings that match", "One name, address, and phone number across the directories Google checks, the health ones included, with old doctor and practice names cleaned up."),
+    ("Review generation", "A short request after each visit, and replies that never confirm someone is a patient or mention anything about their eyes."),
+    ("Your website", "Built for local search, with a call button and online booking up top, your doctors, your plans, and a structure that gets stronger every year."),
+  ],
+
+  "fit_h2": "Which optometry practices this is for",
+  "fit_yes": [
+    "An independent practice with doctors who see patients every week",
+    "You want more of a certain kind of care, like dry eye or kids",
+    "A doctor can spare a little time to approve pages",
+    "You can give it three to six months before you judge it",
+  ],
+  "fit_no": [
+    "You need a full schedule this week. Ads do that faster",
+    "You want a listing in a town where nobody works",
+    "You mostly sell glasses online and rarely see patients",
+    "You want pages for care your state does not let you give",
+  ],
+
+  "faq": [
+    ("How do we compete with the chain stores and online glasses?", "On the map you compete on distance, reviews, and a profile that shows real care, and a chain store has no edge there. Under the map, pages about medical eye care and kids' exams win searches that glasses sellers never go after."),
+    ("How long until the schedule fills up more?", "Usually three to six months to start seeing big results. Fixing the profile and listings moves the map first. Service pages take longer and keep building."),
+    ("Should we list the insurance plans we take?", "Yes, on the site, kept current by your front desk. It is one of the first things patients check, and a page that names the plan helps you show up when they search for it."),
+    ("Can we reply to reviews without breaking privacy rules?", "Yes, with care. Replies thank the person and never confirm they are a patient or mention their eyes or their visit. We write the templates and your team approves them."),
+    ("Should each doctor have a Google profile?", "Sometimes. Google allows one for a doctor who sees patients, with rules for how it is named. In a small practice it can end up competing with the practice listing. We look at your case and decide with you."),
+    ("We have a second location. Does it need its own profile?", "Yes, if it is a real office with staff and its own hours. Each location gets its own profile, its own pages, and its own reviews."),
+    ("Who writes the medical content?", "We write the pages in plain words, and a doctor at your practice approves every one. Nothing about what you treat, your fees, or your plans goes up until you have confirmed it."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Be the practice they book when the eye turns red.",
+  "cta_p": "Start with a free audit of your profile, your reviews, and the three practices showing above you on the map.",
+}
+
+PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE, AUTO_REPAIR, ESTATE_PLANNING, OPTOMETRISTS]

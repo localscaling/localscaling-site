@@ -1,9 +1,8 @@
 {
   "publish": true,
   "cadence_days": 4,
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-19",
   "cities": [
-    "Orlando",
     "Portland",
     "Sacramento",
     "Kansas City",
@@ -15,7 +14,6 @@
     "New York"
   ],
   "industries": [
-    "optometrists",
     "dermatologists",
     "tree services",
     "moving companies",
@@ -283,6 +281,18 @@
       "name": "estate planning attorneys",
       "slug": "local-seo-for-estate-planning-attorneys",
       "date": "2026-12-15"
+    },
+    {
+      "type": "city",
+      "name": "Orlando",
+      "slug": "local-seo-orlando",
+      "date": "2026-12-19"
+    },
+    {
+      "type": "industry",
+      "name": "optometrists",
+      "slug": "local-seo-for-optometrists",
+      "date": "2026-12-19"
     }
   ]
 }
