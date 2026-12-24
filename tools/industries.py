@@ -2418,4 +2418,109 @@ OPTOMETRISTS = {
   "cta_p": "Start with a free audit of your profile, your reviews, and the three practices showing above you on the map.",
 }
 
-PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE, AUTO_REPAIR, ESTATE_PLANNING, OPTOMETRISTS]
+DERMATOLOGISTS = {
+  "slug": "local-seo-for-dermatologists",
+  "title": "Local SEO for Dermatologists | LocalScaling",
+  "meta": "Local SEO for dermatologists and skin clinics. We get your practice into the Google map pack and the search results under it, for patients looking for skin checks, acne care, rash and eczema visits, and cosmetic treatments close to home. Starting at $1,500/mo.",
+  "crumb": "Dermatologists",
+  "eyebrow": "Local SEO for dermatologists",
+  "h1": "Local SEO for dermatologists",
+  "lede": "Someone notices a mole that looks different and wants it checked soon. They type dermatologist near me, look at the map, and call the first practice that seems good and has an opening. We get your practice onto the map and into the results under it, for the visits you want more of.",
+  "short": "dermatology practices",
+  "industry_value": "Medical or clinic",
+  "you": "Your practice",
+
+  "pack_search": "dermatologist near me",
+  "pack_rows": [("Your practice", "Dermatologist · 1.2 mi"), ("Another practice", "Dermatologist · 2.1 mi"), ("A med spa", "Skin care clinic · 2.6 mi")],
+  "organic_rows": [("Skin checks and mole removal in your city", "yourpractice.com"), ("Top dermatologists near you", "a directory"), ("Another practice", "anotherpractice.com")],
+  "pack_note": "Three spots. Someone worried about a mole starts calling from the top.",
+  "both_intro": "When someone searches for a dermatologist, Google shows the map first and the regular results under it. A person with a spreading rash calls from the map and asks who can see them soonest. A parent of a teenager with bad acne reads the sites under it to learn what treatment looks like. A practice that holds a spot in both hears from each of them.",
+
+  "timeline": [(1, 2, "build", "Profile, pages"), (3, 4, "quiet", "Reviews"), (5, 8, "peak", "Skin checks and rashes"), (9, 10, "build", "Cosmetic pages"), (11, 12, "peak", "Deductibles met")],
+  "timeline_start": 1,
+  "timeline_alt": "A twelve month timeline. The profile and pages are built in January and February, March and April go to reviews, May through August bring skin checks, sunburns, and summer rashes, cosmetic pages are added in September and October, and November and December bring patients who have met their deductible and want to be seen before the year ends.",
+  "timeline_caption": "The general shape of a year for a dermatology practice. Acne, eczema, and worrying moles turn up in every month, so the build can start any time.",
+
+  "intent": [
+    ("dermatologist near me", "Someone with a skin problem who wants the closest good practice with an opening", "Your Google Business Profile"),
+    ("skin cancer screening [city]", "A person who spent years in the sun and has decided to get checked", "A service page"),
+    ("acne dermatologist [city]", "A parent whose teenager has tried everything at the drugstore", "A service page"),
+    ("eczema doctor for kids [city]", "A tired parent of a child who scratches all night", "A service page"),
+    ("botox dermatologist [city]", "Someone who wants a doctor's office for cosmetic work", "A cosmetic page"),
+    ("do I need a referral to see a dermatologist", "A new patient who is not sure they can simply call", "A plain answer page"),
+  ],
+
+  "why_eyebrow": "Why dermatology is different",
+  "why_h2": "One waiting room, two kinds of patients",
+  "why_paragraphs": [
+    "Some patients come because something is wrong: a mole, a rash, acne that will not clear. Others come because they want something changed, like wrinkles, spots, or old scars. They type different words, worry about different things, and one of them is paying out of pocket. A site that mixes the two on one page answers neither.",
+    "Finding an appointment is the hard part for many medical patients. They call down a list until someone has room. If you have openings, or keep time for urgent spots, or have a physician assistant who can see people sooner, say so on the profile and the site.",
+    ("pull", "The patient with a changing mole wants two answers: are you good, and how soon can you see me."),
+    "Referrals from family doctors still matter, and a referred patient looks you up before calling. They read the reviews, check the plan list, and look for the doctor's name. On the cosmetic side you share the results with med spas, so your pages need to say plainly who does the treatment and what their training is.",
+  ],
+
+  "leaks_h2": "Six things we find on most dermatology profiles",
+  "leaks_intro": "Any one of them is easy to miss. Added up, they send patients to the next practice on the list.",
+  "leaks": [
+    ("Medical and cosmetic care on one page", "Skin cancer checks sit next to filler and peels under a heading that says Services. Google has no clear page to show for either search."),
+    ("Old doctor listings still live", "A doctor who left years ago still has a profile at your address. It splits your reviews and sends calls to a number nobody answers."),
+    ("Nothing about new patients", "The site never says whether you are taking new patients, how soon, or whether they need a referral. Each one is a reason to call someone else."),
+    ("Pages written for other doctors", "Patients type itchy red patches or bumps on my arms. A page that only uses the clinical name misses the words they use."),
+    ("Skin care clinic as the main category", "That category fits a spa or a facial studio. A practice with dermatologists on staff should lead with Dermatologist, so Google shows it to people who need a doctor."),
+    ("Reviews about the wait and no reply", "Complaints about phones and waiting rooms sit unanswered at the top. A calm reply with no patient details tells the next reader that someone is listening."),
+  ],
+
+  "how_h2": "Built around how patients find a dermatologist",
+  "how": [
+    ("We clean up the profile and the doctor listings", "Dermatologist as the primary category, with Skin care clinic or Laser hair removal service as extras only where they fit. Doctors who left get dealt with, hours are corrected, and the photos show your real office."),
+    ("We split medical and cosmetic into their own sections", "Each side gets its own menu, its own pages, and its own way to book. A worried patient never has to scroll past a filler special to find a skin check."),
+    ("We build a page for each condition and treatment", "Skin checks, mole removal, acne, eczema, psoriasis, rosacea, warts, and the cosmetic treatments you offer. Those pages are what put you in the results under the map."),
+    ("We say how to get in", "New patients, referrals, the plans you take, and what to do about a spot that cannot wait. Your front desk confirms every line and tells us when something changes."),
+    ("We put your doctors up front", "A page for each provider with their training, their board certification where they hold it, and what they see most. Referred patients search the name, and this is where they should land."),
+    ("We report calls and booked visits", "Each month you see where you rank around the office, how that moved, and how many people called or booked, with medical and cosmetic shown apart where your booking system allows it."),
+  ],
+
+  "searches_h2": "What your next patient is typing",
+  "searches": ["dermatologist near me", "skin doctor near me", "dermatologist accepting new patients", "skin cancer screening near me", "acne doctor near me", "dermatologist open Saturday", "pediatric dermatologist near me", "same day dermatologist"],
+  "specialty_searches": ["mole removal", "eczema treatment", "psoriasis specialist", "rosacea treatment", "Mohs surgery", "wart removal", "hair loss doctor", "skin tag removal", "cyst removal", "patch testing for allergies", "melasma treatment", "acne scar treatment"],
+  "searches_note": "Add your city or neighborhood to any of these and that is the search. The condition searches come from people who already know what is bothering them, and many practices have no page for them. Each needs its own page, and that is most of the work.",
+
+  "included": [
+    ("Google Business Profile", "The right primary category, each service listed, true hours, real photos of your office and doctors, and regular posts. This is what wins the map."),
+    ("Condition and treatment pages", "One page for each problem you treat and each treatment you want to do more of, in words patients use and approved by a doctor. This is what wins the listing under the map."),
+    ("Neighborhood and town pages", "One page for each area you draw patients from. People will drive further for a dermatologist than for a dentist, so this often covers more ground."),
+    ("Listings that match", "One name, address, and phone number across the directories Google checks, the health ones included, for the practice and for each doctor."),
+    ("Review generation", "A short request after each visit, and replies that never confirm someone is a patient or say anything about their skin."),
+    ("Your website", "Built for local search, with medical and cosmetic kept apart, your doctors, your plans, a clear way to book, and a structure that gets stronger every year."),
+  ],
+
+  "fit_h2": "Which dermatology practices this is for",
+  "fit_yes": [
+    "A practice with dermatologists who see patients in a real office",
+    "You have room for new patients, or a new provider with an open schedule",
+    "You know which visits you want more of, medical or cosmetic",
+    "You can give it three to six months before you judge it",
+  ],
+  "fit_no": [
+    "You are booked out for months and not adding providers",
+    "You only see patients online and have no office",
+    "You want before and after photos posted without written consent",
+    "You need the cosmetic schedule full this week. Ads do that faster",
+  ],
+
+  "faq": [
+    ("We are booked out already. Why would we do this?", "If the schedule is full of visits you want, you may not need us. Most practices who ask have a new provider to fill, a second office, or want more of one kind of visit. The pages and the profile can point at exactly that."),
+    ("How long until we see new patients from it?", "Usually three to six months to start seeing big results. Fixing the profile and the doctor listings moves the map first. Condition pages take longer and keep building."),
+    ("Should medical and cosmetic have separate websites?", "Usually one site with two clear sections works better, because every page adds to the same name. A separate site makes sense when the cosmetic side has its own brand, its own address, and its own staff."),
+    ("Should each dermatologist have a Google profile?", "Often, yes. Google allows one for a doctor who sees patients, with rules for how it is named. It helps when patients search the doctor by name. We set each one up so it supports the practice listing."),
+    ("Can we post before and after photos?", "On your own site, with written consent and an honest note about typical results. Your team approves each one. Google has its own rules for photos on the profile, and we follow them."),
+    ("How do we compete with med spas for cosmetic searches?", "By being clear about who does the work. A page that names the doctor, their training, and how they decide what suits a patient answers the question people have before they let anyone near their face."),
+    ("Who writes the medical content?", "We write the pages in plain words, and a dermatologist at your practice approves every one. Nothing about a condition, a treatment, or your plans goes up until you have confirmed it."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Be the practice they call about the mole.",
+  "cta_p": "Start with a free audit of your profile, your doctor listings, and the three practices showing above you on the map.",
+}
+
+PAGES = [ACCOUNTANTS, DENTISTS, PLUMBERS, VETERINARIANS, HVAC, ROOFERS, PERSONAL_INJURY, CHIROPRACTORS, ELECTRICIANS, MED_SPAS, FAMILY_LAW, PHYSICAL_THERAPISTS, PEST_CONTROL, LANDSCAPERS, INSURANCE_AGENTS, FINANCIAL_ADVISORS, ORTHODONTISTS, GARAGE_DOORS, WATER_DAMAGE, HOME_CARE, AUTO_REPAIR, ESTATE_PLANNING, OPTOMETRISTS, DERMATOLOGISTS]

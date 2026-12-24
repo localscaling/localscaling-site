@@ -1337,4 +1337,66 @@ ORLANDO = {
   "cta_p": "We map where you rank across Orlando and the towns around it, show you which areas are within reach now, and tell you what the rest would take.",
 }
 
-PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA, MIAMI, TAMPA, ORLANDO]
+PORTLAND = {
+  "slug": "local-seo-portland",
+  "city": "Portland",
+  "short": "Portland",
+  "region": "the Portland metro",
+  "title": "Local SEO Agency in Portland, Oregon | LocalScaling",
+  "meta": "Local SEO for Portland, Oregon service businesses. We get contractors, clinics, and firms into the Google map pack and the search results under it, from St. Johns to Sellwood and out to Beaverton, Gresham, Lake Oswego, and Vancouver. Starting at $1,500/mo.",
+  "eyebrow": "Serving Portland and the metro",
+  "h1": "Local SEO agency in Portland",
+  "lede": "We get local service businesses into the map pack and the search results under it, in the parts of Portland, Oregon where their customers live. People here know their city by its sections and its neighborhoods, and they search the same way.",
+
+  "why_eyebrow": "Why Portland is different",
+  "why_h2": "Six sections, two rivers, and a state line",
+  "why_paragraphs": [
+    "The Willamette River splits Portland into east and west, and Burnside Street splits it into north and south. Every address carries its section: North, Northeast, Northwest, South, Southeast, or Southwest. Locals use those letters all day. A profile or a page that skips them reads like it came from somewhere else.",
+    ("pull", "Ask someone here where they live and you hear Southeast, St. Johns, or Sellwood long before you hear Portland."),
+    "The hills west of downtown add another divide. Beaverton, Hillsboro, and Tigard sit past them in Washington County, with their own offices, clinics, and shops. Milwaukie, Oregon City, and most of Lake Oswego are in Clackamas County to the south. Families there rarely need to cross town for a dentist or an accountant.",
+    "East of 82nd Avenue the city keeps going for miles, through areas that mostly joined Portland in the 1980s and 1990s, until it meets Gresham. Plenty of campaigns stop at the close-in neighborhoods and forget this side has homes, families, and searches of its own.",
+    "Then there is Vancouver, just over the Columbia River and in another state. It shares a metro with Portland, and people cross the bridges every day for work. A search for someone to come to the house still tends to stay on its own side.",
+  ],
+
+  "search_example": "house painter Sellwood",
+  "pack_rows": [("Your company", "Painter · 0.7 mi"), ("Another company", "Painter · 1.6 mi"), ("Another company", "Painter · 2.5 mi")],
+  "organic_rows": [("Interior and exterior painting in Sellwood", "yourcompany.com"), ("House painters in Portland", "a directory"), ("Another company", "anothercompany.com")],
+  "both_intro": "When someone in Portland or a nearby city searches for what you do, Google shows the map first and the regular results under it, and both change with the place they are searching from. A business that holds a spot in both, for that place, gets the call.",
+
+  "how_h2": "Built around how Portland searches",
+  "how": [
+    ("We measure your real reach first", "We check where your profile ranks from a grid of points across the metro, from St. Johns down to Oregon City. A search from your own office says very little about the other side of the river. The plan comes from the grid."),
+    ("We build a page for each place people name", "A couple in Montavilla looking for a family lawyer types Montavilla or Southeast Portland, and a homeowner in Tigard types Tigard. Your site and profile use the names people here actually say."),
+    ("We plan each side of the hills on its own", "The west side suburbs and the east side neighborhoods are separate markets. We win the side your office is on first, then add the other with its own pages and its own reviews."),
+    ("We show your CCB number where Oregon wants it", "Oregon asks contractors to put their Construction Contractors Board number in their advertising, websites included. If you are a contractor, yours goes on every page we build, where a careful homeowner will look for it."),
+  ],
+
+  "included": [
+    ("Google Business Profile", "Categories that fit your work, each service listed, a service area drawn around the places you really go, real photos, and regular posts. This is what wins the map."),
+    ("Neighborhood and city pages", "A page for each part of Portland and each nearby city you want, written for the people who live there. These are what put you in the results under the map."),
+    ("Listings that match", "One name, address, and phone number on every directory Google compares, from the national ones to the Oregon and trade ones, with the section letters the same on each."),
+    ("Review generation", "A request sent at the right moment after each job or visit, so every area you serve collects recent reviews from people who live there."),
+    ("Monthly reporting", "Your rank on the grid, area by area, what changed since last month, and how many people called."),
+    ("Your website", "Built for local search from the start, with a page for each service and each place you work. Every client gets one."),
+  ],
+
+  "areas_h2": "Areas we work across Portland and nearby cities",
+  "areas": ["Pearl District","Northwest District","St. Johns","Kenton","Alberta Arts District","Irvington","Hollywood","Laurelhurst","Hawthorne","Montavilla","Woodstock","Sellwood-Moreland","Lents","Multnomah Village","Hillsdale","Beaverton","Hillsboro","Tigard","Lake Oswego","Gresham"],
+  "areas_note": "These are a starting point. If your neighborhood or city is missing, ask and we will tell you honestly whether it is within reach.",
+  "more_cities": ["local-seo-los-angeles", "local-seo-houston", "local-seo-phoenix", "local-seo-dallas", "local-seo-san-diego", "local-seo-chicago", "local-seo-san-antonio", "local-seo-austin", "local-seo-jacksonville", "local-seo-fort-worth", "local-seo-charlotte", "local-seo-columbus", "local-seo-indianapolis", "local-seo-san-jose", "local-seo-seattle", "local-seo-denver", "local-seo-nashville", "local-seo-las-vegas", "local-seo-atlanta", "local-seo-miami", "local-seo-tampa", "local-seo-orlando"],
+
+  "faq": [
+    ("You are not in Portland. Does that matter?", "No. Google looks at your location, your profile, your reviews, and your site, and none of those depend on where we sit. We run Portland campaigns remotely and report to you every month."),
+    ("How long until I see results?", "Usually three to six months to start seeing big results. Some parts of the metro move faster than others, and we tell you which before you commit."),
+    ("Should our pages say Southeast Portland or name the neighborhood?", "Both, where people use both. Some searches name the section and some name Woodstock or Lents. One good page can carry the section in its opening lines and the neighborhood in its title, and the grid shows which one brings the calls."),
+    ("We are in Portland. Can we show up for customers in Vancouver?", "In the results under the map, yes, with good pages for the work you do there. On the map, distance counts, so your side of the Columbia comes first. A second listing needs a real staffed office in Vancouver. If your trade is licensed, check what Washington asks for before you go after that work."),
+    ("We are in Beaverton. Do we need a Portland page?", "Only if you want work in the city. Your Beaverton page comes first, because that is where your profile is strongest. After that we usually add the closest west side areas, then the parts of Portland you ask for."),
+    ("Can one profile cover the whole metro?", "No single listing reaches from Hillsboro to Gresham and down to Oregon City. You win the area around your address first, then reach further with neighborhood and city pages as the profile gets stronger. A virtual office or a mailbox can get the whole profile suspended."),
+    ("What does it cost?", "Campaigns start at $1,500 a month, with no setup fee. Month to month."),
+  ],
+
+  "cta_h": "Find out which parts of Portland you can win.",
+  "cta_p": "We map where you rank across Portland and the cities around it, show you which areas are within reach now, and tell you what the rest would take.",
+}
+
+PAGES = [LOS_ANGELES, HOUSTON, PHOENIX, DALLAS, SAN_DIEGO, CHICAGO, SAN_ANTONIO, AUSTIN, JACKSONVILLE, FORT_WORTH, CHARLOTTE, COLUMBUS, INDIANAPOLIS, SAN_JOSE, SEATTLE, DENVER, NASHVILLE, LAS_VEGAS, ATLANTA, MIAMI, TAMPA, ORLANDO, PORTLAND]
